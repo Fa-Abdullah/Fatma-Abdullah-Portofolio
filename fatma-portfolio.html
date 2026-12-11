@@ -1,0 +1,1802 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="violet">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fatma Abdullah — AI Engineer</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fatma Abdullah — AI Engineer">
+<meta property="og:description" content="Generative AI, NLP, Computer Vision and RAG. 53 published projects and an A+ graduation project that ranked in two national hackathons.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#060310">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236C34C0'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='white' font-family='Georgia,serif'%3EF%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Fatma Abdullah — AI Engineer. Generative AI, NLP, Computer Vision and RAG. 53 published projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  /* rose royal — dark (default) */
+  --bg:#060310;
+  --bg-2:#0C0718;
+  --panel:rgba(255,235,242,0.035);
+  --panel-2:rgba(255,235,242,0.06);
+  --panel-solid:#110B1D;
+  --line:rgba(255,226,236,0.10);
+  --line-2:rgba(255,226,236,0.18);
+  --text:#F7EFEC;
+  --text-dim:#DCC7CE;
+  --text-mute:#9C8791;
+  --gold:#E3C08A;
+  /* Noor materials */
+  --sh-hi:#FFFFFF; --sh-1:#F8F4FF; --sh-2:#E4DCF6; --sh-3:#B9ABD8; --sh-4:#6E5F92;
+  --metal-1:#CFC5E2; --metal-2:#8377A3; --metal-3:#3A3050;
+  --visor-1:#241A38; --visor-2:#0B0616;
+  --shadow:0 24px 70px rgba(0,0,0,.45);
+  --shadow-soft:0 14px 44px rgba(0,0,0,.35);
+  --radius-s:12px; --radius-m:20px; --radius-l:30px;
+  --maxw:1220px;
+  --nav-h:76px;
+  --glass:rgba(16,11,26,.62);
+  --grain-op:.16;
+}
+/* accent families */
+:root[data-accent="rose"]{
+  --accent-3:#F7B4C4; --accent-4:#FDE3EA;
+  --accent:#E24F76;
+  --accent-2:#F49AAE;
+  --accent-deep:#8E1F42;
+  --accent-rgb:226,79,118;
+  --accent2-rgb:244,154,174;
+  --orb-deep:#1a0a12;
+}
+:root[data-accent="violet"]{
+  --accent-3:#C0A4F0; --accent-4:#E6DAFF;
+  --accent:#6C34C0;
+  --accent-2:#A182DC;
+  --accent-deep:#26104C;
+  --accent-rgb:108,52,192;
+  --accent2-rgb:161,130,220;
+  --orb-deep:#0B0418;
+}
+/* light */
+:root[data-theme="light"]{
+  --bg:#FDF8F4;
+  --bg-2:#F6E3E5;
+  --panel:rgba(255,255,255,.72);
+  --panel-2:rgba(255,255,255,.92);
+  --panel-solid:#ffffff;
+  --line:rgba(80,25,45,.12);
+  --line-2:rgba(80,25,45,.22);
+  --text:#1F0D14;
+  --text-dim:#4B2B36;
+  --text-mute:#8A6976;
+  --gold:#A87A3C;
+  --glass:rgba(255,255,255,.72);
+  --shadow:0 30px 80px rgba(120,50,75,.16);
+  --shadow-soft:0 14px 40px rgba(120,50,75,.12);
+  --grain-op:.13;
+  --sh-hi:#FFFFFF; --sh-1:#FFFFFF; --sh-2:#EFE9FB; --sh-3:#C6B9E4; --sh-4:#7A6A9C;
+  --metal-1:#E0D9EE; --metal-2:#9386B2; --metal-3:#4E4468;
+}
+:root[data-theme="light"][data-accent="rose"]{ --accent-3:#E07E9A; --accent-4:#F3C3D0; --accent:#C42F5B; --accent-2:#E8748F; --accent-deep:#7C1637; --accent-rgb:196,47,91; --accent2-rgb:232,116,143; }
+:root[data-theme="light"][data-accent="violet"]{ --accent-3:#9A74E0; --accent-4:#CDB8F5; --accent:#57258F; --accent-2:#8A63C4; --accent-deep:#2A1052; --accent-rgb:87,37,143; --accent2-rgb:138,99,196; }
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:hidden}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:'Space Grotesk',system-ui,sans-serif; font-size:16.5px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  transition:background .5s ease,color .5s ease;
+}
+html[dir="rtl"] body{ font-family:'IBM Plex Sans Arabic','Space Grotesk',sans-serif; }
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,html[dir="rtl"] h4{ font-family:'IBM Plex Sans Arabic',serif; font-weight:600; }
+h1,h2,h3,h4{ font-family:'Fraunces',Georgia,serif; font-weight:500; letter-spacing:-.018em; margin:0; line-height:1.08 }
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--accent);color:#fff}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 34px}
+@media(max-width:700px){ .wrap{padding:0 20px} body{font-size:15.5px} }
+
+/* ============ ATMOSPHERE ============ */
+.atmo{position:fixed;inset:0;z-index:-3;pointer-events:none;overflow:hidden;background:
+  linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 45%,var(--bg) 100%);}
+.blob{position:absolute;border-radius:50%;filter:blur(110px);opacity:.30;mix-blend-mode:screen}
+:root[data-theme="light"] .blob{mix-blend-mode:multiply;opacity:.22;filter:blur(90px)}
+.b1{width:48vw;height:48vw;left:58%;top:-16%;background:radial-gradient(circle,rgba(var(--accent-rgb),.55),transparent 68%);animation:drift1 26s ease-in-out infinite}
+.b2{width:42vw;height:42vw;left:-14%;top:18%;background:radial-gradient(circle,rgba(var(--accent2-rgb),.38),transparent 68%);animation:drift2 32s ease-in-out infinite}
+.b3{width:55vw;height:40vw;left:20%;top:62%;background:radial-gradient(circle,rgba(var(--accent-rgb),.28),transparent 70%);animation:drift3 38s ease-in-out infinite}
+@keyframes drift1{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-6vw,7vh,0) scale(1.12)}}
+@keyframes drift2{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(7vw,-6vh,0) scale(1.1)}}
+@keyframes drift3{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-8vw,-5vh,0) scale(1.15)}}
+.grain{position:fixed;inset:-150px;z-index:-2;pointer-events:none;opacity:var(--grain-op);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.42'/%3E%3C/svg%3E");
+  animation:grainShift 8s steps(6) infinite}
+@keyframes grainShift{0%{transform:translate(0,0)}20%{transform:translate(-14px,9px)}40%{transform:translate(9px,-14px)}60%{transform:translate(-9px,-9px)}80%{transform:translate(14px,6px)}100%{transform:translate(0,0)}}
+:root[data-theme="light"] .atmo::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(255,255,255,.85),transparent 26%),
+             radial-gradient(70% 40% at 50% 0%,rgba(var(--accent2-rgb),.16),transparent 70%)}
+.vign{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 40%,transparent 45%,rgba(0,0,0,.55) 100%)}
+:root[data-theme="light"] .vign{background:radial-gradient(120% 90% at 50% 40%,transparent 50%,rgba(140,70,95,.13) 100%)}
+.spot{position:fixed;inset:0;z-index:-1;pointer-events:none;transition:opacity .4s;
+  background:radial-gradient(360px circle at var(--mx,50%) var(--my,40%),rgba(var(--accent-rgb),.055),transparent 70%)}
+:root[data-theme="light"] .spot{background:radial-gradient(360px circle at var(--mx,50%) var(--my,40%),rgba(var(--accent2-rgb),.08),transparent 72%)}
+@media(hover:none){.spot{display:none}}
+
+/* ============ CURSOR ============ */
+/* native cursor kept on purpose */
+
+/* ============ PROGRESS ============ */
+.prog{position:fixed;top:0;left:0;height:2px;width:0;z-index:200;
+  background:linear-gradient(90deg,var(--accent-2),var(--accent))}
+
+/* ============ NAV ============ */
+.nav-outer{position:fixed;top:16px;left:0;right:0;z-index:150;display:flex;justify-content:center;padding:0 16px}
+.nav{display:flex;align-items:center;gap:4px;background:var(--glass);border:1px solid var(--line);
+  backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);
+  border-radius:999px;padding:7px 8px 7px 16px;box-shadow:var(--shadow-soft);max-width:100%}
+html[dir="rtl"] .nav{padding:7px 16px 7px 8px}
+.brand{display:flex;align-items:center;gap:10px;margin-inline-end:10px}
+.brand-mark{width:26px;height:26px;flex:none}
+.brand-name{font-family:'Fraunces',serif;font-size:15px;white-space:nowrap}
+html[dir="rtl"] .brand-name{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600}
+.nav-links{display:flex;gap:2px}
+.nav-links a{font-size:13.5px;color:var(--text-dim);padding:8px 12px;border-radius:999px;transition:.25s;white-space:nowrap;position:relative}
+.nav-links a:hover{color:var(--text);background:var(--panel-2)}
+.nav-links a.active{color:var(--accent-2)}
+.nav-tools{display:flex;align-items:center;gap:5px;margin-inline-start:8px;padding-inline-start:10px;border-inline-start:1px solid var(--line)}
+.ibtn{width:33px;height:33px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+  color:var(--text-dim);font-size:11.5px;letter-spacing:.04em;transition:.25s;flex:none}
+.ibtn:hover{color:var(--text);border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--accent-rgb),.13)}
+.ibtn svg{width:15px;height:15px}
+.accent-btn span{width:13px;height:13px;border-radius:50%;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:block}
+.nav-cta{font-size:13px;padding:9px 17px;border-radius:999px;color:#fff;white-space:nowrap;
+  background:linear-gradient(120deg,var(--accent),var(--accent-deep));box-shadow:0 6px 18px rgba(var(--accent-rgb),.22)}
+.burger{display:none}
+@media(max-width:960px){ .nav-links{display:none} .burger{display:flex} .nav-cta{display:none} }
+.sheet{position:fixed;inset:0;z-index:149;background:rgba(8,5,16,.95);backdrop-filter:blur(10px);
+  display:none;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+:root[data-theme="light"] .sheet{background:rgba(251,244,241,.97)}
+.sheet.open{display:flex}
+.sheet a{font-family:'Fraunces',serif;font-size:30px;padding:12px 0;color:var(--text)}
+html[dir="rtl"] .sheet a{font-family:'IBM Plex Sans Arabic',sans-serif}
+.sheet .x{position:absolute;top:24px;inset-inline-end:24px}
+
+/* ============ SHARED ============ */
+section{position:relative;padding:118px 0}
+@media(max-width:700px){section{padding:84px 0}}
+.sec-head{max-width:760px;margin-bottom:54px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--accent-2);margin-bottom:20px;font-weight:500}
+.kicker b{font-family:'Fraunces',serif;font-size:12px;letter-spacing:.1em;color:var(--text-mute);font-weight:400}
+.kicker i{width:26px;height:1px;background:linear-gradient(90deg,var(--accent),transparent);display:block}
+.sec-head h2{font-size:clamp(30px,4.4vw,52px);margin-bottom:16px}
+.sec-head p{color:var(--text-mute);font-size:16px;max-width:600px}
+.rule{height:1px;border:none;margin:0;background:linear-gradient(90deg,transparent,var(--line-2) 20%,rgba(var(--accent-rgb),.5) 50%,var(--line-2) 80%,transparent)}
+.grad{background:linear-gradient(100deg,var(--accent-2),var(--accent) 55%,var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:11.5px;letter-spacing:.03em;padding:5px 11px;border-radius:999px;border:1px solid var(--line);
+  color:var(--text-dim);background:var(--panel);white-space:nowrap}
+.tag-row{display:flex;flex-wrap:wrap;gap:7px}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-size:14.5px;
+  transition:transform .25s cubic-bezier(.2,.8,.3,1),box-shadow .25s,background .25s;will-change:transform}
+.btn-primary{background:linear-gradient(120deg,var(--accent),var(--accent-deep));color:#fff;box-shadow:0 10px 26px rgba(var(--accent-rgb),.22)}
+.btn-primary:hover{box-shadow:0 14px 34px rgba(var(--accent-rgb),.32)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--text);background:var(--panel)}
+.btn-ghost:hover{border-color:var(--accent);background:var(--panel-2)}
+.btn .play-i{width:17px;height:17px;flex:none}
+.btn .arr{transition:transform .3s}
+.btn:hover .arr{transform:translateX(4px)}
+html[dir="rtl"] .btn:hover .arr{transform:translateX(-4px)}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .85s cubic-bezier(.2,.8,.3,1),transform .85s cubic-bezier(.2,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .blob,.grain,.marquee-track{animation:none!important}
+  #noor .flt,#noor .plume,#noor .gshadow,#noor .eyes-on,#noor .core{animation:none!important}
+  html{scroll-behavior:auto}
+}
+
+/* ============ HERO ============ */
+.hero{min-height:100svh;display:flex;align-items:center;padding:calc(var(--nav-h) + 54px) 0 40px;position:relative;overflow:hidden}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;opacity:.45;pointer-events:none}
+.hero-inner{position:relative;z-index:2;width:100%}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--text-mute);border:1px solid var(--line);background:var(--panel);padding:7px 15px;border-radius:999px;margin-bottom:26px}
+.pulse{width:7px;height:7px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero h1{font-size:clamp(46px,9.2vw,118px);line-height:.92;letter-spacing:-.035em;margin-bottom:6px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.09em;margin-bottom:-.09em}
+.hero h1 .ln span{display:block;transform:translateY(105%);animation:rise .95s cubic-bezier(.16,1,.3,1) forwards}
+.hero h1 .ln:nth-child(2) span{animation-delay:.11s}
+@keyframes rise{to{transform:none}}
+.hero h1 em{font-style:italic;font-weight:300}
+html[dir="rtl"] .hero h1 em{font-style:normal;font-weight:400}
+.hero-role{font-size:clamp(15px,2.1vw,21px);color:var(--text-dim);margin:18px 0 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;
+  opacity:0;animation:fadeUp .8s .42s forwards}
+.rotor{font-family:'Fraunces',serif;color:var(--accent-2);min-width:min(320px,58vw);display:inline-block}
+html[dir="rtl"] .rotor{font-family:'IBM Plex Sans Arabic',sans-serif}
+.hero-sub{max-width:580px;color:var(--text-mute);font-size:16.5px;opacity:0;animation:fadeUp .8s .54s forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;opacity:0;animation:fadeUp .8s .66s forwards}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr;gap:30px}}
+@media(max-width:700px){
+  .orb-stage{width:min(230px,58vw)}
+  .orb-chip{font-size:11px;padding:6px 11px}
+  .fdiv{display:none}
+  .stat-rail{gap:22px 30px;margin-top:42px}
+}
+
+/* orb */
+.orb-wrap{position:relative;display:grid;place-items:center;opacity:0;animation:fadeUp 1.1s .5s forwards}
+.orb-stage{position:relative;width:min(360px,72vw);aspect-ratio:1;display:grid;place-items:center}
+.orb{width:100%;aspect-ratio:1;border-radius:50%;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 33% 28%,rgba(var(--accent2-rgb),.95),rgba(var(--accent-rgb),.62) 40%,var(--accent-deep) 74%,var(--orb-deep,#140a18) 100%);
+  box-shadow:0 0 90px rgba(var(--accent-rgb),.22),
+             inset -18px -22px 60px rgba(0,0,0,.6),
+             inset 12px 14px 38px rgba(255,255,255,.10);
+  animation:breathe 10s ease-in-out infinite}
+:root[data-theme="light"] .orb{
+  background:radial-gradient(circle at 33% 28%,#fff,rgba(var(--accent2-rgb),.85) 34%,rgba(var(--accent-rgb),.85) 68%,var(--accent-deep) 100%);
+  box-shadow:0 26px 70px rgba(var(--accent-rgb),.32),
+             inset -16px -20px 50px rgba(90,20,50,.35),
+             inset 14px 16px 40px rgba(255,255,255,.55)}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.018)}}
+.orb-sweep{position:absolute;inset:-25%;border-radius:50%;opacity:.26;mix-blend-mode:screen;
+  background:conic-gradient(from 0deg,transparent 0deg,rgba(255,255,255,.4) 44deg,transparent 100deg,transparent 210deg,rgba(var(--accent2-rgb),.45) 258deg,transparent 310deg);
+  animation:spin 34s linear infinite;filter:blur(14px)}
+:root[data-theme="light"] .orb-sweep{mix-blend-mode:soft-light;opacity:.45}
+.orb-core{position:absolute;left:31%;top:26%;width:11%;height:7.5%;border-radius:50%;filter:blur(8px);
+  background:rgba(255,255,255,.55)}
+.orb-grid{position:absolute;inset:0;border-radius:50%;opacity:.13;
+  background:repeating-linear-gradient(0deg,transparent 0 13px,rgba(255,255,255,.35) 13px 14px),
+             repeating-linear-gradient(90deg,transparent 0 13px,rgba(255,255,255,.18) 13px 14px);
+  mask-image:radial-gradient(circle at 50% 50%,#000 42%,transparent 76%);
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 42%,transparent 76%)}
+.orb-halo{position:absolute;inset:-7%;border-radius:50%;border:1px solid var(--line-2);pointer-events:none}
+.ring{position:absolute;inset:-15%;border-radius:50%;border:1px dashed rgba(var(--accent2-rgb),.20);animation:spin 46s linear infinite}
+.ring::after{content:"";position:absolute;top:-3.5px;left:calc(50% - 3.5px);width:7px;height:7px;border-radius:50%;
+  background:var(--accent-2);box-shadow:0 0 9px rgba(var(--accent2-rgb),.6)}
+.ring.r2{inset:-30%;border-style:solid;border-color:rgba(var(--accent-rgb),.12);animation-duration:72s;animation-direction:reverse}
+.ring.r2::after{width:5px;height:5px;top:-2.5px;left:calc(50% - 2.5px);background:var(--accent);box-shadow:0 0 8px rgba(var(--accent-rgb),.6)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orb-chip{position:absolute;padding:7px 14px;border-radius:999px;font-size:12px;letter-spacing:.04em;
+  background:var(--glass);border:1px solid var(--line-2);backdrop-filter:blur(12px);box-shadow:var(--shadow-soft);white-space:nowrap}
+.c1{top:6%;inset-inline-start:-4%;animation:float 9s ease-in-out infinite}
+.c2{bottom:14%;inset-inline-end:-8%;animation:float 11s ease-in-out .8s infinite}
+.c3{bottom:-2%;inset-inline-start:12%;animation:float 10s ease-in-out 1.6s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+.stat-rail{display:flex;flex-wrap:wrap;gap:34px;margin-top:58px;padding-top:26px;border-top:1px solid var(--line);
+  opacity:0;animation:fadeUp .8s .8s forwards}
+.stat b{display:block;direction:ltr;unicode-bidi:isolate;font-family:'Fraunces',serif;font-size:clamp(26px,3.4vw,38px);line-height:1;color:var(--text)}
+.stat span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-mute)}
+html[dir="rtl"] .stat span{letter-spacing:0;text-transform:none;font-size:13px}
+.scroll-cue{position:absolute;bottom:30px;inset-inline-start:34px;display:flex;flex-direction:column;align-items:center;gap:10px;
+  font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--text-mute);z-index:2;opacity:.8}
+.scroll-cue span{writing-mode:vertical-rl}
+html[dir="rtl"] .scroll-cue span{writing-mode:vertical-rl;letter-spacing:0}
+.scroll-cue i{width:1px;height:54px;background:linear-gradient(180deg,var(--accent),transparent);display:block}
+@media(max-width:1100px){.scroll-cue{display:none}}
+
+/* ============ MARQUEE ============ */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;
+  background:var(--panel);backdrop-filter:blur(6px)}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:slide 38s linear infinite}
+html[dir="rtl"] .marquee-track{animation-direction:reverse}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.marquee-track span{font-family:'Fraunces',serif;font-size:19px;color:var(--text-mute);display:flex;align-items:center;gap:44px;white-space:nowrap}
+.marquee-track span::after{content:"◆";color:var(--accent);font-size:9px}
+
+/* ============ STORY ============ */
+.story-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+@media(max-width:940px){.story-layout{grid-template-columns:1fr;gap:34px}}
+.story-sticky{position:sticky;top:120px}
+.story-sticky h2{font-size:clamp(28px,3.8vw,46px)}
+.facts{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden}
+.facts div{background:var(--bg);padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+:root[data-theme="light"] .facts div{background:var(--panel-2)}
+.facts span{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--text-mute)}
+html[dir="rtl"] .facts span{letter-spacing:0;text-transform:none;font-size:12px}
+.facts b{font-family:'Fraunces',serif;font-weight:500;font-size:15px;line-height:1.3}
+html[dir="rtl"] .facts b{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+@media(max-width:940px){.story-sticky{position:static}}
+.story-quote{margin-top:34px;padding:26px 28px;border-radius:var(--radius-m);border:1px solid var(--line);
+  background:var(--panel);position:relative;overflow:hidden}
+.story-quote::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--accent),transparent)}
+.story-quote p{font-family:'Fraunces',serif;font-size:19px;line-height:1.5;font-style:italic;color:var(--text-dim)}
+html[dir="rtl"] .story-quote p{font-family:'IBM Plex Sans Arabic',sans-serif;font-style:normal;font-size:18px}
+.beats{display:flex;flex-direction:column;gap:2px;position:relative}
+.beat{display:grid;grid-template-columns:auto 1fr;gap:26px;padding:28px 0;border-bottom:1px solid var(--line);position:relative}
+.beat:last-child{border-bottom:none}
+.beat-n{font-family:'Fraunces',serif;font-size:14px;color:var(--accent);padding-top:6px;letter-spacing:.1em}
+.beat h3{font-size:23px;margin-bottom:10px}
+.beat p{color:var(--text-mute);font-size:16px}
+.beat::after{content:"";position:absolute;inset-inline-start:-26px;top:34px;width:7px;height:7px;border-radius:50%;
+  background:var(--accent);opacity:0;transform:scale(.4);transition:.6s}
+.beat.in::after{opacity:1;transform:none}
+@media(max-width:700px){.beat{grid-template-columns:1fr;gap:6px}.beat::after{display:none}}
+
+/* ============ WORK ============ */
+.featured{display:grid;grid-template-columns:1.05fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius-l);
+  overflow:hidden;background:var(--panel);margin-bottom:54px;box-shadow:var(--shadow)}
+@media(max-width:900px){.featured{grid-template-columns:1fr}}
+.feat-art{position:relative;min-height:400px;background:
+  radial-gradient(80% 80% at 30% 25%,rgba(var(--accent-rgb),.35),transparent 70%),
+  linear-gradient(160deg,var(--accent-deep),transparent 65%);overflow:hidden}
+#featCanvas{position:absolute;inset:0;width:100%;height:100%}
+.feat-badge{position:absolute;top:22px;inset-inline-start:22px;z-index:2;display:flex;gap:8px;flex-wrap:wrap}
+.pill-award{font-size:11.5px;padding:6px 13px;border-radius:999px;background:rgba(10,5,8,.55);border:1px solid rgba(255,255,255,.2);
+  color:#fff;backdrop-filter:blur(10px);letter-spacing:.03em}
+.feat-body{padding:44px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+@media(max-width:700px){.feat-body{padding:28px}}
+.feat-body h3{font-size:clamp(25px,3.2vw,34px)}
+.feat-body>p{color:var(--text-mute)}
+.awards{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.award{display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--text-dim);border:1px solid var(--line);
+  padding:9px 14px;border-radius:12px;background:var(--panel-2)}
+.award b{direction:ltr;unicode-bidi:isolate;font-family:'Fraunces',serif;color:var(--gold);font-size:15px}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.fp{font-size:13px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);color:var(--text-mute);
+  background:transparent;transition:.25s;display:inline-flex;align-items:center;gap:7px}
+.fp em{direction:ltr;unicode-bidi:isolate;font-style:normal;font-size:11px;opacity:.6}
+.fp:hover{color:var(--text);border-color:var(--line-2)}
+.fp.active{color:#fff;background:linear-gradient(120deg,var(--accent),var(--accent-deep));border-color:transparent}
+.fdiv{width:1px;height:22px;background:var(--line);align-self:center;margin:0 6px}
+
+.grid-p{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.card{grid-column:span 4;border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden;background:var(--panel);
+  position:relative;cursor:pointer;transition:transform .45s cubic-bezier(.2,.8,.3,1),border-color .35s,box-shadow .45s;
+  display:flex;flex-direction:column;min-height:270px;animation:cardIn .55s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes cardIn{from{opacity:0;transform:translateY(22px) scale(.98)}}
+.card.wide{grid-column:span 6}
+@media(max-width:900px){.card,.card.wide{grid-column:span 6}}
+@media(max-width:620px){.card,.card.wide{grid-column:span 12}}
+.card:hover{transform:translateY(-6px);border-color:rgba(var(--accent-rgb),.45);box-shadow:0 26px 60px rgba(0,0,0,.4)}
+:root[data-theme="light"] .card:hover{box-shadow:0 26px 55px rgba(140,60,90,.18)}
+.card-art{height:118px;position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:linear-gradient(140deg,rgba(var(--accent-rgb),.13),transparent 70%),var(--panel-2)}
+.card-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.14));pointer-events:none}
+:root[data-theme="light"] .card-art::after{background:linear-gradient(180deg,transparent 60%,rgba(120,50,75,.07))}
+.card-art svg{position:absolute;inset:0;width:100%;height:100%}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card h3{font-size:18px;line-height:1.25}
+.card p{font-size:13.6px;color:var(--text-mute);line-height:1.55;flex:1}
+.card .tag{font-size:10.8px;padding:4px 9px}
+.card-idx{direction:ltr;unicode-bidi:isolate;position:absolute;top:12px;inset-inline-end:14px;font-family:'Fraunces',serif;font-size:12px;color:var(--text-mute);
+  opacity:.65;z-index:2}
+.card-open{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--accent-2);opacity:0;transform:translateY(5px);transition:.3s}
+.card:hover .card-open{opacity:1;transform:none}
+
+/* integrated load-more tile */
+.more-tile{grid-column:span 12;border:1px dashed var(--line-2);border-radius:var(--radius-m);background:var(--panel);
+  padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  transition:.3s;cursor:pointer}
+.more-tile:hover{border-color:var(--accent);background:var(--panel-2)}
+.more-tile .mt-l{display:flex;flex-direction:column;gap:5px}
+.more-tile b{font-family:'Fraunces',serif;font-size:19px;font-weight:500}
+.more-tile small{font-size:12.5px;color:var(--text-mute)}
+.mt-bar{flex:1;min-width:140px;height:3px;border-radius:99px;background:var(--line);overflow:hidden;max-width:280px}
+.mt-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent-2),var(--accent));transition:width .5s}
+.mt-go{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;color:var(--text);border:1px solid var(--line-2);
+  padding:11px 20px;border-radius:999px;background:var(--panel-2);white-space:nowrap}
+.more-tile:hover .mt-go{border-color:var(--accent);color:var(--accent-2)}
+
+/* ============ SKILLS ============ */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:16px}
+.sk{border:1px solid var(--line);border-radius:var(--radius-m);padding:24px;background:var(--panel);position:relative;
+  overflow:hidden;transition:.4s;cursor:pointer}
+.sk::before{content:"";position:absolute;inset:0;opacity:0;transition:.4s;
+  background:radial-gradient(90% 90% at 12% 0%,rgba(var(--accent-rgb),.2),transparent 62%)}
+.sk:hover{border-color:rgba(var(--accent-rgb),.45);transform:translateY(-4px)}
+.sk:hover::before{opacity:1}
+.sk>*{position:relative;z-index:1}
+.sk-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:10px}
+.sk h4{font-size:19px;display:flex;align-items:center;gap:10px}
+.sk-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+.sk-count{font-size:11.5px;color:var(--text-mute);white-space:nowrap;border:1px solid var(--line);padding:3px 9px;border-radius:999px}
+.sk-hint{margin-top:14px;font-size:12px;color:var(--accent-2);opacity:0;transition:.3s}
+.sk:hover .sk-hint{opacity:1}
+
+/* ============ TIMELINE ============ */
+.tl{position:relative;padding-inline-start:26px}
+.tl::before{content:"";position:absolute;inset-inline-start:0;top:8px;bottom:8px;width:1px;
+  background:linear-gradient(180deg,var(--accent),var(--line) 70%,transparent)}
+.tr{display:grid;grid-template-columns:130px 1fr;gap:26px;padding:22px 0;position:relative}
+.tr::before{content:"";position:absolute;inset-inline-start:-30px;top:30px;width:9px;height:9px;border-radius:50%;
+  background:var(--bg);border:1.5px solid var(--accent)}
+@media(max-width:700px){.tr{grid-template-columns:1fr;gap:6px}}
+.tdate{direction:ltr;unicode-bidi:isolate;font-family:'Fraunces',serif;font-size:14.5px;color:var(--accent-2);padding-top:3px;letter-spacing:.02em}
+.tr h4{font-size:19.5px;margin-bottom:3px}
+.org{font-size:13px;color:var(--text-dim);display:block;margin-bottom:9px}
+.tr p{color:var(--text-mute);font-size:15px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media(max-width:960px){.two-col{grid-template-columns:1fr;gap:40px}}
+
+/* ============ CERTS ============ */
+.cert-hero{border:1px solid var(--line);border-radius:var(--radius-l);padding:32px;background:
+  linear-gradient(130deg,rgba(var(--accent-rgb),.14),transparent 55%),var(--panel);margin-bottom:26px;position:relative;overflow:hidden}
+.cert-hero .seal{position:absolute;inset-inline-end:-30px;top:-30px;width:180px;height:180px;opacity:.16}
+.cert-hero h3{font-size:clamp(21px,2.6vw,27px);margin-bottom:8px;max-width:640px}
+.cert-hero .issuer{color:var(--text-mute);font-size:13.5px}
+.cert-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px}
+.cc{border:1px solid var(--line);border-radius:14px;padding:16px 17px;background:var(--panel);transition:.3s;display:flex;
+  flex-direction:column;gap:7px;position:relative}
+.cc:hover{border-color:rgba(var(--accent-rgb),.45);background:var(--panel-2);transform:translateY(-3px)}
+.cc h4{font-size:15px;line-height:1.35;padding-inline-end:16px}
+.cc .meta{unicode-bidi:isolate;font-size:12px;color:var(--text-mute);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cc .iss{color:var(--accent-2);font-weight:500}
+.cc .ext{position:absolute;top:15px;inset-inline-end:14px;opacity:0;transition:.3s;color:var(--accent-2)}
+.cc:hover .ext{opacity:1}
+.cc svg{width:13px;height:13px}
+
+/* ============ MILESTONES ============ */
+.mile-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.mile{border:1px solid var(--line);border-radius:var(--radius-m);padding:28px 24px;background:var(--panel);text-align:center;
+  position:relative;overflow:hidden;transition:.4s}
+.mile:hover{border-color:rgba(var(--accent-rgb),.5);transform:translateY(-4px)}
+.mile b{display:block;direction:ltr;unicode-bidi:isolate;font-family:'Fraunces',serif;font-size:clamp(34px,5vw,50px);line-height:1;
+  background:linear-gradient(140deg,var(--accent-2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.mile span{font-size:12.5px;color:var(--text-mute);margin-top:10px;display:block}
+
+/* ============ CONTACT ============ */
+.contact-box{border:1px solid var(--line);border-radius:var(--radius-l);padding:clamp(34px,6vw,70px);text-align:center;
+  background:radial-gradient(90% 120% at 50% 0%,rgba(var(--accent-rgb),.18),transparent 62%),var(--panel);
+  position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.contact-box h2{font-size:clamp(32px,6vw,62px);margin-bottom:16px}
+.contact-box>p{color:var(--text-mute);max-width:480px;margin:0 auto 34px}
+.mailrow{display:inline-flex;align-items:center;gap:0;border:1px solid var(--line-2);border-radius:999px;background:var(--panel-2);
+  padding:6px 6px 6px 22px;margin-bottom:26px;max-width:100%;flex-wrap:nowrap}
+html[dir="rtl"] .mailrow{padding:6px 22px 6px 6px}
+.mailrow code{font-family:'Space Grotesk',monospace;font-size:14.5px;color:var(--text);letter-spacing:.01em;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;direction:ltr}
+.copy-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-size:13px;color:#fff;
+  background:linear-gradient(120deg,var(--accent),var(--accent-deep));margin-inline-start:14px;white-space:nowrap;flex:none}
+@media(max-width:560px){ .mailrow{flex-direction:column;border-radius:20px;padding:16px;gap:12px} .copy-btn{margin:0} }
+.contact-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.cpill{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:999px;border:1px solid var(--line-2);
+  font-size:14px;transition:.3s;background:var(--panel)}
+.cpill:hover{border-color:var(--accent);background:var(--panel-2);transform:translateY(-2px)}
+.cpill svg{width:17px;height:17px}
+.toast{position:fixed;bottom:28px;inset-inline-start:50%;transform:translate(-50%,20px);z-index:300;opacity:0;pointer-events:none;
+  background:var(--panel-solid);border:1px solid var(--accent);color:var(--text);padding:12px 22px;border-radius:999px;
+  font-size:13.5px;box-shadow:var(--shadow);transition:.35s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ FOOTER ============ */
+footer{border-top:1px solid var(--line);padding:38px 0;margin-top:20px}
+.foot{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.foot-brand{font-family:'Fraunces',serif;font-size:16px}
+html[dir="rtl"] .foot-brand{font-family:'IBM Plex Sans Arabic',sans-serif}
+.foot-links{display:flex;gap:20px;font-size:13.5px;color:var(--text-mute)}
+.foot-links a:hover{color:var(--accent-2)}
+.egg{font-size:11px;color:var(--text-mute);opacity:.28;letter-spacing:.3em;transition:.5s;cursor:default;user-select:none}
+.egg:hover{opacity:1;color:var(--accent-2);letter-spacing:.42em}
+
+/* ============ MODAL ============ */
+.ov{position:fixed;inset:0;z-index:400;background:rgba(5,2,4,.78);backdrop-filter:blur(8px);display:flex;align-items:center;
+  justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:.32s}
+.ov.open{opacity:1;pointer-events:auto}
+.modal{background:var(--panel-solid);border:1px solid var(--line-2);border-radius:var(--radius-l);max-width:620px;width:100%;
+  max-height:86vh;overflow:auto;transform:translateY(22px) scale(.97);transition:.4s cubic-bezier(.2,.8,.3,1);position:relative}
+.ov.open .modal{transform:none}
+.modal-art{height:150px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.modal-art svg{position:absolute;inset:0;width:100%;height:100%}
+.modal-in{padding:30px 32px 32px}
+@media(max-width:600px){.modal-in{padding:24px}}
+.modal h3{font-size:25px;margin-bottom:14px;padding-inline-end:34px}
+.modal-desc{color:var(--text-dim);font-size:15.5px;margin-bottom:22px}
+.mlabel{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--text-mute);margin-bottom:9px}
+html[dir="rtl"] .mlabel{letter-spacing:0;text-transform:none;font-size:12px}
+.mcats{font-size:13.5px;color:var(--accent-2);margin-bottom:24px}
+.mlink{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;font-size:14px;color:#fff;
+  background:linear-gradient(120deg,var(--accent),var(--accent-deep))}
+.modal-close{position:absolute;top:16px;inset-inline-end:16px;width:34px;height:34px;border-radius:50%;z-index:3;
+  background:rgba(10,5,8,.55);border:1px solid rgba(255,255,255,.22);color:#fff;display:flex;align-items:center;justify-content:center;
+  backdrop-filter:blur(8px)}
+.mgap{height:22px}
+
+/* ============ NOOR ============ */
+#noor{position:fixed;z-index:190;inset-inline-end:26px;bottom:24px;
+  width:clamp(140px,13.5vw,212px);
+  transform:translate(var(--nx,0px),var(--ny,0px));touch-action:none;cursor:grab;
+  transition:opacity .45s ease,transform .95s cubic-bezier(.2,.8,.3,1),width .95s cubic-bezier(.2,.8,.3,1)}
+#noor.intro{width:clamp(210px,24vw,330px);z-index:186}
+#noor.settled{transition:opacity .45s ease,transform .45s cubic-bezier(.2,.8,.3,1)}
+#noor.dragging{transition:none;cursor:grabbing}
+#noor.gone{opacity:0;pointer-events:none;
+  transform:translate(var(--nx,0px),calc(var(--ny,0px) + 50px)) scale(.7)}
+#noor svg{width:100%;height:auto;display:block;overflow:visible;
+  filter:drop-shadow(0 16px 34px rgba(0,0,0,.42))}
+:root[data-theme="light"] #noor svg{filter:drop-shadow(0 16px 32px rgba(90,40,120,.22))}
+@media(max-width:820px){#noor{width:clamp(112px,27vw,150px);inset-inline-end:12px;bottom:12px}
+  #noor.intro{width:clamp(138px,38vw,196px)}}
+
+#noorBubble{position:absolute;z-index:6;bottom:88%;inset-inline-end:44%;width:max-content;max-width:min(230px,44vw);
+  background:var(--glass);border:1px solid var(--line-2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-radius:16px 16px 4px 16px;padding:10px 14px;font-size:13.2px;line-height:1.5;color:var(--text);
+  box-shadow:var(--shadow-soft);opacity:0;transform:translateY(8px) scale(.94);pointer-events:none;
+  transform-origin:bottom right;transition:.35s cubic-bezier(.2,.8,.3,1)}
+html[dir="rtl"] #noorBubble{border-radius:16px 16px 16px 4px;transform-origin:bottom left}
+#noorBubble.show{opacity:1;transform:none}
+@media(max-width:820px){#noorBubble{font-size:12.4px;padding:8px 11px;bottom:92%;inset-inline-end:40%}}
+
+#noor .flt{animation:nFlt 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes nFlt{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+#noor .plume{transform-box:fill-box;transform-origin:50% 0;animation:nPlume 3.4s ease-in-out infinite}
+@keyframes nPlume{0%,100%{transform:scaleY(1) scaleX(1);opacity:.85}50%{transform:scaleY(1.12) scaleX(.92);opacity:1}}
+#noor .gshadow{animation:nGsh 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes nGsh{0%,100%{transform:scale(1);opacity:.45}50%{transform:scale(.88);opacity:.28}}
+#noor .pupils{transform:translate(var(--px,0px),var(--py,0px));transition:transform .3s cubic-bezier(.2,.8,.3,1)}
+#noor .eyes-on{transform-box:fill-box;transform-origin:center;animation:nBlink 6.4s infinite}
+@keyframes nBlink{0%,95.5%,100%{transform:scaleY(1)}97%{transform:scaleY(.06)}98.4%{transform:scaleY(1)}}
+#noor .core{animation:nCore 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes nCore{0%,100%{opacity:.7}50%{opacity:1}}
+#noor .head{transform-box:fill-box;transform-origin:50% 96%;transition:transform .55s cubic-bezier(.2,.8,.3,1)}
+#noor .limb{transition:transform .55s cubic-bezier(.2,.8,.3,1);transform-box:fill-box;transform-origin:50% 6%;
+  transform:rotate(16deg)}
+#noor .h-open{opacity:1}#noor .h-point{opacity:0}
+#noor .e-on{opacity:1}#noor .e-shut,#noor .e-arc,#noor .e-wide{opacity:0}
+#noor .m-idle{opacity:1}#noor .m-smile,#noor .m-o,#noor .m-flat,#noor .m-talk{opacity:0}
+#noor .fx{opacity:0;transition:opacity .3s}
+
+#noor[data-pose="idle"] .arm.L .limb{transform:rotate(13deg)}
+#noor[data-pose="idle"] .arm.R .limb{transform:rotate(20deg)}
+
+/* he stands on the end side, so he points back toward the content */
+#noor[data-pose="point"] .arm.L .limb{transform:rotate(112deg)}
+#noor[data-pose="point"] .arm.L .h-open{opacity:0}
+#noor[data-pose="point"] .arm.L .h-point{opacity:1}
+#noor[data-pose="point"] .head{transform:rotate(-6deg)}
+#noor[data-pose="point"] .pupils{--px:-8px;--py:-2px}
+html[dir="rtl"] #noor[data-pose="point"] .arm.L .limb{transform:rotate(13deg)}
+html[dir="rtl"] #noor[data-pose="point"] .arm.L .h-open{opacity:1}
+html[dir="rtl"] #noor[data-pose="point"] .arm.L .h-point{opacity:0}
+html[dir="rtl"] #noor[data-pose="point"] .arm.R .limb{transform:rotate(112deg)}
+html[dir="rtl"] #noor[data-pose="point"] .arm.R .h-open{opacity:0}
+html[dir="rtl"] #noor[data-pose="point"] .arm.R .h-point{opacity:1}
+html[dir="rtl"] #noor[data-pose="point"] .head{transform:rotate(6deg)}
+html[dir="rtl"] #noor[data-pose="point"] .pupils{--px:8px;--py:-2px}
+
+#noor[data-pose="wave"] .arm.R .limb{animation:nWave 1.05s ease-in-out infinite}
+@keyframes nWave{0%,100%{transform:rotate(128deg)}50%{transform:rotate(152deg)}}
+#noor[data-pose="wave"] .e-on{opacity:0}#noor[data-pose="wave"] .e-arc{opacity:1}
+#noor[data-pose="wave"] .m-idle{opacity:0}#noor[data-pose="wave"] .m-smile{opacity:1}
+#noor[data-pose="wave"] .head{transform:rotate(-5deg)}
+
+#noor[data-pose="think"] .arm.L .limb{transform:rotate(122deg)}
+#noor[data-pose="think"] .head{transform:rotate(-9deg)}
+#noor[data-pose="think"] .pupils{--px:3px;--py:-7px}
+#noor[data-pose="think"] .m-idle{opacity:0}#noor[data-pose="think"] .m-flat{opacity:1}
+#noor[data-pose="think"] .fx-think{opacity:1}
+
+#noor[data-pose="talk"] .m-idle{opacity:0}#noor[data-pose="talk"] .m-talk{opacity:1}
+#noor[data-pose="talk"] .m-talk{animation:nTalk .4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes nTalk{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1.15)}}
+#noor[data-pose="talk"] .arm.L .limb{transform:rotate(64deg)}
+
+#noor[data-pose="sleep"] .e-on{opacity:0}#noor[data-pose="sleep"] .e-shut{opacity:1}
+#noor[data-pose="sleep"] .m-idle{opacity:0}#noor[data-pose="sleep"] .m-flat{opacity:1}
+#noor[data-pose="sleep"] .head{transform:rotate(-15deg) translateY(5px)}
+#noor[data-pose="sleep"] .limb{transform:rotate(8deg)}
+#noor[data-pose="sleep"] .fx-z{opacity:1}
+#noor[data-pose="sleep"] .eyes-on{animation:none}
+#noor[data-pose="sleep"] .flt{animation-duration:9s}
+
+#noor[data-pose="waking"] .e-on{opacity:0}#noor[data-pose="waking"] .e-shut{opacity:1}
+#noor[data-pose="waking"] .head{transform:rotate(-6deg)}
+
+#noor[data-pose="surprise"] .e-on{opacity:0}#noor[data-pose="surprise"] .e-wide{opacity:1}
+#noor[data-pose="surprise"] .m-idle{opacity:0}#noor[data-pose="surprise"] .m-o{opacity:1}
+#noor[data-pose="surprise"] .limb{transform:rotate(104deg)}
+#noor[data-pose="surprise"] .head{transform:translateY(-6px)}
+
+#noor[data-pose="look"] .pupils{--px:9px;--py:3px}
+#noor[data-pose="look"] .head{transform:rotate(7deg)}
+#noor[data-pose="yawn"] .m-idle{opacity:0}#noor[data-pose="yawn"] .m-o{opacity:1}
+#noor[data-pose="yawn"] .e-on{opacity:0}#noor[data-pose="yawn"] .e-arc{opacity:1}
+#noor[data-pose="yawn"] .head{transform:rotate(-7deg)}
+
+</style>
+</head>
+<body>
+
+<div class="atmo"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+<div class="grain"></div>
+<div class="vign"></div>
+<div class="spot" id="spot"></div>
+<div class="prog" id="prog"></div>
+
+<div class="nav-outer">
+  <nav class="nav">
+    <a href="#hero" class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-opacity=".22" stroke-width="1.2"/>
+        <path d="M14 28V14.5C14 13.1 15.1 12 16.5 12H26" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M14.8 20.5H23" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        <circle cx="27.4" cy="24.6" r="4.2" fill="url(#bg1)"/>
+        <defs><linearGradient id="bg1" x1="23" y1="20" x2="32" y2="29">
+          <stop stop-color="var(--accent-2)"/><stop offset="1" stop-color="var(--accent)"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="brand-name" data-ar="فاطمة عبدالله">Fatma Abdullah</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#story" data-ar="القصة">Story</a>
+      <a href="#work" data-ar="الشغل">Work</a>
+      <a href="#skills" data-ar="المهارات">Skills</a>
+      <a href="#experience" data-ar="الخبرة">Experience</a>
+      <a href="#certifications" data-ar="الشهادات">Certifications</a>
+    </div>
+    <div class="nav-tools">
+      <button class="ibtn" id="langToggle" aria-label="Language">EN</button>
+      <button class="ibtn accent-btn" id="accentToggle" aria-label="Accent colour" title="Rose / Violet"><span></span></button>
+      <button class="ibtn" id="noorBtn" aria-label="Noor" title="Noor">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M6.8 5.2 8.6 8.4M17.2 5.2 15.4 8.4" stroke-linecap="round"/>
+          <rect x="4.4" y="7.4" width="15.2" height="12" rx="5.8"/>
+          <circle cx="9.6" cy="13.4" r="1.7" fill="currentColor" stroke="none"/>
+          <circle cx="14.4" cy="13.4" r="1.7" fill="currentColor" stroke="none"/>
+        </svg>
+      </button>
+      <button class="ibtn" id="themeToggle" aria-label="Theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"></svg>
+      </button>
+      <a href="#contact" class="nav-cta" data-ar="تواصل معايا">Let's talk</a>
+      <button class="ibtn burger" id="burgerBtn" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </nav>
+</div>
+
+<div class="sheet" id="sheet">
+  <button class="ibtn x" id="closeSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a href="#story" data-ar="القصة">Story</a>
+  <a href="#work" data-ar="الشغل">Work</a>
+  <a href="#skills" data-ar="المهارات">Skills</a>
+  <a href="#experience" data-ar="الخبرة">Experience</a>
+  <a href="#certifications" data-ar="الشهادات">Certifications</a>
+  <a href="#contact" data-ar="تواصل">Contact</a>
+</div>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-eyebrow"><span class="pulse"></span> <span data-ar="متاحة لفرص جديدة · القاهرة">Open to opportunities · Cairo</span></span>
+        <h1>
+          <span class="ln"><span data-ar="فاطمة">Fatma</span></span>
+          <span class="ln"><span><em data-ar="عبدالله">Abdullah</em></span></span>
+        </h1>
+        <p class="hero-role">
+          <span data-ar="مهندسة ذكاء اصطناعي —">AI Engineer —</span>
+          <span class="rotor" id="rotor">Generative AI</span>
+        </p>
+        <p class="hero-sub" data-ar="بصمم وبنفّذ أنظمة ذكاء اصطناعي كاملة من أول الفكرة لحد المنتج الشغال — نماذج توليدية، مساعدين مبنيين على الـ RAG، وأنظمة رؤية حاسوبية. 53 مشروع منشور، ومشروع تخرج جاب مركزين في هاكاثونين على مستوى الجمهورية.">I design and ship applied AI systems end to end — generative models, retrieval-augmented assistants, and computer vision pipelines. 53 published projects, and a graduation project that placed in two national hackathons.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary magnetic"><span data-ar="استكشف الشغل">Explore the work</span> <span class="arr">→</span></a>
+          <a href="#story" class="btn btn-ghost magnetic" data-ar="اقرأ القصة">Read the story</a>
+          <a href="https://drive.google.com/file/d/1qfWRu94LiLquEivSF83ikJtUUrOF5d9F/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-ghost magnetic"><span data-ar="شوف الـ CV">View CV</span></a>
+        </div>
+      </div>
+
+      <div class="orb-wrap">
+        <div class="orb-stage">
+          <span class="ring"></span><span class="ring r2"></span>
+          <span class="orb-halo"></span>
+          <div class="orb">
+            <span class="orb-grid"></span>
+            <span class="orb-sweep"></span>
+            <span class="orb-core"></span>
+          </div>
+          <span class="orb-chip c1">RAG</span>
+          <span class="orb-chip c2">Computer Vision</span>
+          <span class="orb-chip c3">LLMs</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stat-rail">
+      <div class="stat"><b class="cnt" data-to="53">0</b><span data-ar="مشروع منشور">Published projects</span></div>
+      <div class="stat"><b class="cnt" data-to="20">0</b><span data-ar="شهادة معتمدة">Certifications</span></div>
+      <div class="stat"><b class="cnt" data-to="2">0</b><span data-ar="مركز في هاكاثونات">Hackathon placements</span></div>
+      <div class="stat"><b>A+</b><span data-ar="تقدير مشروع التخرج">Graduation project</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span data-ar="انزل">Scroll</span><i></i></div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- ================= STORY ================= -->
+<section id="story">
+  <div class="wrap">
+    <div class="story-layout">
+      <div class="story-sticky reveal">
+        <span class="kicker"><i></i> <b>01</b> <span data-ar="القصة">The story</span></span>
+        <h2 data-ar="نسخة مختصرة من طريق طويل.">A short version of a long road.</h2>
+        <div class="story-quote">
+          <p data-ar="همّي الأول ماكانش الفلوس — كان إني أبقى كويسة فعلًا في اللي بعمله. ولو هقول لنفسي في أولى سنة حاجة واحدة: ابدئي بدري، مفيش وقت مثالي للبداية.">My priority was never the money — it was becoming genuinely good at this. And if I could tell my first-year self one thing: start early. There is no perfect moment to begin.</p>
+        </div>
+        <div class="facts">
+          <div><span data-ar="المكان">Based in</span><b data-ar="القاهرة، مصر">Cairo, Egypt</b></div>
+          <div><span data-ar="الدراسة">Degree</span><b data-ar="علوم حاسب وذكاء اصطناعي — بنها">B.Sc. CS &amp; AI — Benha</b></div>
+          <div><span data-ar="التخصص">Focus</span><b>GenAI · NLP · CV · RAG</b></div>
+          <div><span data-ar="حاليًا">Currently</span><b data-ar="مطوّرة ذكاء اصطناعي فريلانس">Freelance AI Developer</b></div>
+        </div>
+      </div>
+
+      <div class="beats">
+        <div class="beat reveal">
+          <span class="beat-n">01</span>
+          <div>
+            <h3 data-ar="البداية">The start</h3>
+            <p data-ar="اتعلمت البرمجة قبل الكلية، وبعدين درست علوم حاسب وذكاء اصطناعي. ومن أول سنة قررت إني ما أستناش الكلية توصّلني لحاجة، فاخترت الـ Web Development ومشيت فيه لحد ما عملت تطبيق MERN كامل.">I learned to code before university, then studied Computer Science and AI. From my first year I decided not to wait for the degree to take me somewhere — I chose web development, went deep, and shipped a full MERN stack application.</p>
+          </div>
+        </div>
+        <div class="beat reveal">
+          <span class="beat-n">02</span>
+          <div>
+            <h3 data-ar="التحوّل">The shift</h3>
+            <p data-ar="وبعدين الـ Chatbots خدت انتباهي — فكرة واحدة ممكن تغيّر شكل التعامل مع أي حاجة. وتدريب الـ AI &amp; Automation في BARQ Systems أكّد الإحساس ده، ومن تالتة بقى الـ AI هو الاتجاه الوحيد.">Then chatbots caught my attention — one idea capable of changing how people interact with everything. An AI &amp; Automation internship at BARQ Systems confirmed it, and from third year onward AI was the only direction.</p>
+          </div>
+        </div>
+        <div class="beat reveal">
+          <span class="beat-n">03</span>
+          <div>
+            <h3 data-ar="الشغل">The build</h3>
+            <p data-ar="ومن ساعتها: 53 مشروع منشور، تدريب مع DEPI وNVIDIA × ITI وNamasoft، شهادة IBM في هندسة الـ Generative AI، شغل فريلانس مع عملاء حقيقيين، ومشروع تخرج بتقدير <bdi dir=&quot;ltr&quot;>A+</bdi> جاب مركزين في هاكاثونين.">Since then: 53 published projects, training with DEPI, NVIDIA × ITI and Namasoft, IBM's Generative AI Engineering certificate, freelance work with real clients, and an A+ graduation project that placed in two hackathons.</p>
+          </div>
+        </div>
+        <div class="beat reveal">
+          <span class="beat-n">04</span>
+          <div>
+            <h3 data-ar="النهارده">Today</h3>
+            <p data-ar="بشتغل على أنظمة ذكاء اصطناعي تطبيقية — من التوليد والاسترجاع للرؤية الحاسوبية والصوت — وبأخد الفكرة من التجربة الأولى لحد ما تبقى حاجة شغالة فعلًا.">I work on applied AI systems — generation, retrieval, vision and speech — and I take an idea from first experiment to something that actually runs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= WORK ================= -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><i></i> <b>02</b> <span data-ar="الشغل">Selected work</span></span>
+      <h2 data-ar="53 مشروع في اللغة، الرؤية، الاسترجاع، والتعلم الآلي التطبيقي."><span class="grad">53 projects</span> across language, vision, retrieval and applied ML.</h2>
+      <p data-ar="فلتر حسب المجال، أو اتصفح كل حاجة. كل كارت بيفتح ويوريك المشروع بيعمل إيه، اتبنى بإيه، ولينك الكود.">Filter by domain, or browse everything. Each card opens with what it does, what it is built with, and a link to the code.</p>
+    </div>
+
+    <div class="featured reveal">
+      <div class="feat-art">
+        <canvas id="featCanvas"></canvas>
+        <div class="feat-badge">
+          <span class="pill-award" data-ar="مشروع التخرج · تقدير A+">Graduation project · A+</span>
+        </div>
+      </div>
+      <div class="feat-body">
+        <span class="kicker" style="margin-bottom:6px"><i></i> <span data-ar="المشروع المميز">Featured</span></span>
+        <h3 data-ar="كوكبي — رفيق علاجي بالذكاء الاصطناعي لأطفال الـ ADHD">Kawkaby — AI therapeutic companion for children with ADHD</h3>
+        <p data-ar="نظام علاجي قائم على اللعب لأطفال الـ ADHD، بيجمع بين الرؤية الحاسوبية والـ NLP: تتبّع لحظي للنظر والوضعية وتحليل الحركة بـ MediaPipe وOpenCV، حوالين شات بوت صوتي عربي/إنجليزي بيتكيّف مع حالة الطفل.">A gamified AI therapeutic system for children with ADHD, combining computer vision and NLP — real-time gaze tracking, pose estimation and movement analysis with MediaPipe and OpenCV, wrapped around a bilingual Arabic/English voice chatbot that adapts to the child.</p>
+        <div class="tag-row">
+          <span class="tag">MediaPipe</span><span class="tag">OpenCV</span><span class="tag">Whisper</span><span class="tag">LangChain</span>
+        </div>
+        <div class="awards">
+          <span class="award"><b>4th</b> <span data-ar="هاكاثون DeltaCities — 50,000 جنيه">DeltaCities Hackathon — EGP 50,000</span></span>
+          <span class="award"><b>3rd</b> <span data-ar="هاكاثون Mastermind — 10,000 جنيه">Mastermind Hackathon — EGP 10,000</span></span>
+        </div>
+        <a href="https://drive.google.com/drive/folders/13gJfZBzYTtyvftJ8bXXNaO3ix8SFSzeJ?usp=sharing" target="_blank" rel="noopener" class="btn btn-primary magnetic" style="margin-top:10px;align-self:flex-start">
+          <svg class="play-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M10.2 8.6 15.4 12l-5.2 3.4V8.6Z" fill="currentColor" stroke-linejoin="round"/></svg>
+          <span data-ar="شوف الديمو">Watch the demo</span> <span class="arr">→</span></a>
+      </div>
+    </div>
+
+    <div class="filters" id="filters"></div>
+    <div class="grid-p" id="grid"></div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><i></i> <b>03</b> <span data-ar="المهارات">What I build with</span></span>
+      <h2 data-ar="ستاك اتشكّل من تنفيذ مشاريع حقيقية، مش من مذاكرة نظرية.">A stack shaped by shipping real projects, not studying theory.</h2>
+      <p data-ar="اضغط على أي مجال عشان تشوف المشاريع اللي اتبنت بيه.">Tap any domain to jump to the projects built with it.</p>
+    </div>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= EXPERIENCE + EDUCATION ================= -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><i></i> <b>04</b> <span data-ar="الخبرة والتعليم">Experience &amp; education</span></span>
+      <h2 data-ar="فين طبّقت ده فعليًا.">Where this was applied in practice.</h2>
+    </div>
+    <div class="two-col">
+      <div class="reveal">
+        <span class="kicker"><i></i> <span data-ar="الخبرة العملية">Experience</span></span>
+        <div class="tl">
+          <div class="tr">
+            <div class="tdate">2025 — <span data-ar="دلوقتي">Now</span></div>
+            <div>
+              <h4 data-ar="مطوّرة ذكاء اصطناعي — فريلانس">Freelance AI Developer</h4>
+              <span class="org">Khamsat · Mostaql · <span data-ar="عملاء مباشرين">Direct clients</span></span>
+              <p data-ar="بسلّم حلول برمجية وشات بوت ورؤية حاسوبية من أول تحديد المطلوب لحد التسليم، باستخدام Python وأدوات الذكاء الاصطناعي الحديثة.">Delivering custom software, chatbot and computer vision solutions end to end — from scoping through delivery — with Python and modern AI tooling.</p>
+            </div>
+          </div>
+          <div class="tr">
+            <div class="tdate">2024</div>
+            <div>
+              <h4 data-ar="متدربة ذكاء اصطناعي وأتمتة">AI &amp; Automation Intern</h4>
+              <span class="org">BARQ Systems</span>
+              <p data-ar="تدريب عملي على UiPath وأتمتة العمليات — التدريب اللي وجّهني فعليًا للتخصص في الـ AI.">Hands-on training in UiPath and business process automation — the internship that pointed me toward AI as a specialization.</p>
+            </div>
+          </div>
+          <div class="tr">
+            <div class="tdate">2023</div>
+            <div>
+              <h4 data-ar="متدربة NLP">NLP Intern</h4>
+              <span class="org">Namasoft</span>
+              <p data-ar="شغل على تقنيات الـ NLP ومعالجة النصوص وتطبيقات نماذج اللغة.">Worked on NLP techniques, text preprocessing and language-model applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <span class="kicker"><i></i> <span data-ar="التعليم والتدريب">Education &amp; training</span></span>
+        <div class="tl">
+          <div class="tr">
+            <div class="tdate">2022 — 2026</div>
+            <div>
+              <h4 data-ar="بكالوريوس علوم حاسب وذكاء اصطناعي">B.Sc. Computer Science &amp; AI</h4>
+              <span class="org">Benha University · GPA 3.49 / 4.00</span>
+              <p data-ar="تخصص ذكاء اصطناعي من تالتة، جنب سلسلة مشاريع شخصية في الـ ML والـ deep learning والـ generative AI.">AI specialization from third year, alongside a self-directed run of projects across ML, deep learning and generative AI.</p>
+            </div>
+          </div>
+          <div class="tr">
+            <div class="tdate">2024</div>
+            <div>
+              <h4 data-ar="متدربة Generative AI">Generative AI Trainee</h4>
+              <span class="org">Digital Egypt Pioneers Initiative (DEPI)</span>
+              <p data-ar="تدريب شامل في Python والـ Machine Learning والـ Deep Learning والـ NLP والـ LLMs والـ Prompt Engineering.">End-to-end training across Python, machine learning, deep learning, NLP, LLMs and prompt engineering.</p>
+            </div>
+          </div>
+          <div class="tr">
+            <div class="tdate">2024</div>
+            <div>
+              <h4>Generative AI for Beginners</h4>
+              <span class="org">ITI × NVIDIA</span>
+              <p data-ar="تدريب تأسيسي في الـ generative AI ومفاهيم الـ LLM وworkflows الذكاء الاصطناعي.">Foundational training in generative AI, LLM concepts and AI workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certifications">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><i></i> <b>05</b> <span data-ar="الشهادات">Certifications</span></span>
+      <h2 data-ar="20 شهادة معتمدة من IBM وNVIDIA وNamasoft."><span class="grad">20 credentials</span> from IBM, NVIDIA and Namasoft.</h2>
+      <p data-ar="كل شهادة لينكها موصّل لصفحة التحقق الرسمية.">Every credential links to its official verification page.</p>
+    </div>
+
+    <div class="cert-hero reveal">
+      <svg class="seal" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width=".8">
+        <circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="36"/><circle cx="50" cy="50" r="26"/>
+        <path d="M50 4v92M4 50h92M18 18l64 64M82 18L18 82"/>
+      </svg>
+      <span class="kicker"><i></i> <span data-ar="الشهادة الأساسية">Anchor credential</span></span>
+      <h3>IBM Generative AI Engineering — Professional Certificate</h3>
+      <span class="issuer" data-ar="IBM · 2025 · مسار كامل من 10 كورسات، كل واحد فيهم موثّق تحت">IBM · 2025 · a full 10-course track, each course verified individually below</span>
+    </div>
+
+    <div class="cert-tabs" id="certTabs"></div>
+    <div class="cert-grid" id="certGrid"></div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= MILESTONES ================= -->
+<section id="milestones">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><i></i> <b>06</b> <span data-ar="محطات">Milestones</span></span>
+      <h2 data-ar="أرقام من الرحلة.">Numbers from the road.</h2>
+    </div>
+    <div class="mile-grid reveal">
+      <div class="mile"><b>4<sup style="font-size:.5em">th</sup></b><span data-ar="هاكاثون DeltaCities">DeltaCities Hackathon</span></div>
+      <div class="mile"><b>3<sup style="font-size:.5em">rd</sup></b><span data-ar="هاكاثون Mastermind">Mastermind Hackathon</span></div>
+      <div class="mile"><b>A+</b><span data-ar="تقدير مشروع التخرج">Graduation project grade</span></div>
+      <div class="mile"><b>3.49</b><span data-ar="المعدل التراكمي من 4.00">GPA out of 4.00</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <span class="kicker" style="justify-content:center"><i></i> <b>07</b> <span data-ar="تواصل">Contact</span></span>
+      <h2 data-ar="يلا نبني حاجة.">Let's build something.</h2>
+      <p data-ar="عندك مشروع، أو فكرة، أو حابب تتكلم في الـ AI؟ الإيميل أسرع طريقة توصلني.">Have a project, an idea, or just want to talk AI? Email is the fastest way to reach me.</p>
+      <div class="mailrow">
+        <code id="mailText">tmatm2540@gmail.com</code>
+        <button class="copy-btn magnetic" id="copyMail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="15" height="15"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          <span data-ar="انسخ الإيميل">Copy email</span>
+        </button>
+      </div>
+      <div class="contact-links">
+        <a href="https://drive.google.com/file/d/1qfWRu94LiLquEivSF83ikJtUUrOF5d9F/view?usp=sharing" target="_blank" rel="noopener" class="cpill magnetic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          <span data-ar="شوف الـ CV">View CV</span>
+        </a>
+        <a href="mailto:tmatm2540@gmail.com?subject=Hello%20Fatma" class="cpill magnetic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span data-ar="افتح برنامج الإيميل">Open mail app</span>
+        </a>
+        <a href="https://linkedin.com/in/fatma-abdullah" target="_blank" rel="noopener" class="cpill magnetic">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9Z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/Fa-Abdullah" target="_blank" rel="noopener" class="cpill magnetic">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.5c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.9-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span class="foot-brand" data-ar="فاطمة عبدالله">Fatma Abdullah</span>
+    <div class="foot-links">
+      <a href="#work" data-ar="الشغل">Work</a>
+      <a href="https://drive.google.com/file/d/1qfWRu94LiLquEivSF83ikJtUUrOF5d9F/view?usp=sharing" target="_blank" rel="noopener" data-ar="الـ CV">CV</a>
+      <a href="https://linkedin.com/in/fatma-abdullah" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Fa-Abdullah" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:tmatm2540@gmail.com" data-ar="إيميل">Email</a>
+    </div>
+    <span class="egg" title="◆">abdullah</span>
+  </div>
+</footer>
+
+<div id="noor" data-pose="sleep">
+  <div id="noorBubble"></div>
+  <svg class="noor" viewBox="0 0 380 500" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="shell_main" x1=".25" y1="0" x2=".75" y2="1"><stop offset="0" stop-color="var(--sh-hi)"></stop><stop offset=".32" stop-color="var(--sh-1)"></stop><stop offset=".74" stop-color="var(--sh-2)"></stop><stop offset="1" stop-color="var(--sh-3)"></stop></linearGradient><linearGradient id="mtl_main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--metal-1)"></stop><stop offset=".6" stop-color="var(--metal-2)"></stop><stop offset="1" stop-color="var(--metal-3)"></stop></linearGradient><linearGradient id="visor_main" x1=".3" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="var(--visor-1)"></stop><stop offset="1" stop-color="var(--visor-2)"></stop></linearGradient><linearGradient id="fin_main" x1=".5" y1="1" x2=".5" y2="0"><stop offset="0" stop-color="var(--accent)"></stop><stop offset=".6" stop-color="var(--accent-2)"></stop><stop offset="1" stop-color="var(--accent-3)"></stop></linearGradient><linearGradient id="plume_main" x1=".5" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="var(--accent-4)" stop-opacity=".9"></stop><stop offset=".45" stop-color="var(--accent-2)" stop-opacity=".6"></stop><stop offset="1" stop-color="var(--accent)" stop-opacity="0"></stop></linearGradient><linearGradient id="rim_main" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="var(--accent-4)" stop-opacity="0"></stop><stop offset=".6" stop-color="var(--accent-4)" stop-opacity=".55"></stop><stop offset="1" stop-color="var(--accent-4)" stop-opacity=".12"></stop></linearGradient><radialGradient id="iris_main"><stop offset="0" stop-color="#fff"></stop><stop offset=".34" stop-color="var(--accent-4)"></stop><stop offset=".72" stop-color="var(--accent-2)"></stop><stop offset="1" stop-color="var(--accent-deep)"></stop></radialGradient><radialGradient id="coreG_main"><stop offset="0" stop-color="#fff"></stop><stop offset=".4" stop-color="var(--accent-3)"></stop><stop offset="1" stop-color="var(--accent)"></stop></radialGradient><filter id="soft_main" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="10"></feGaussianBlur></filter><filter id="blur6_main" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"></feGaussianBlur></filter><filter id="glow_main" x="-90%" y="-90%" width="280%" height="280%"><feGaussianBlur stdDeviation="4" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter><clipPath id="headClip_main"><path d="M98 138 C98 78 138 46 190 46 C242 46 282 78 282 138 C282 196 244 226 190 226 C136 226 98 196 98 138 Z"></path></clipPath><clipPath id="visorClip_main"><rect x="112" y="72" width="156" height="124" rx="62"></rect></clipPath><clipPath id="bodyClip_main"><path d="M144 252 C144 238 164 232 190 232 C216 232 236 238 236 252 L230 308 C228 328 212 338 190 338 C168 338 152 328 150 308 Z"></path></clipPath></defs><ellipse class="gshadow" cx="190" cy="464" rx="56" ry="9" fill="var(--accent)" opacity=".45" filter="url(#blur6_main)"></ellipse><g class="flt"><g filter="url(#blur6_main)" opacity=".5"><path class="plume" d="M156 324 C150 374 174 414 190 456 C206 414 230 374 224 324 Z" fill="url(#plume_main)"></path></g><path class="plume" d="M162 324 C157 368 178 402 190 438 C202 402 223 368 218 324 Z" fill="url(#plume_main)"></path><ellipse cx="190" cy="332" rx="30" ry="9" fill="var(--accent-4)" opacity=".75" filter="url(#blur6_main)"></ellipse><path d="M144 252 C144 238 164 232 190 232 C216 232 236 238 236 252 L230 308 C228 328 212 338 190 338 C168 338 152 328 150 308 Z" fill="url(#shell_main)"></path><g clip-path="url(#bodyClip_main)"><ellipse cx="226" cy="342" rx="68" ry="42" fill="var(--sh-4)" opacity=".45" filter="url(#soft_main)"></ellipse><ellipse cx="166" cy="246" rx="26" ry="12" fill="#fff" opacity=".8" filter="url(#soft_main)" transform="rotate(-16 166 246)"></ellipse><ellipse cx="190" cy="336" rx="44" ry="13" fill="var(--accent-3)" opacity=".5" filter="url(#soft_main)"></ellipse></g><path d="M144 252 C144 238 164 232 190 232 C216 232 236 238 236 252 L230 308 C228 328 212 338 190 338 C168 338 152 328 150 308 Z" fill="none" stroke="url(#rim_main)" stroke-width="2.2"></path><g class="core" filter="url(#glow_main)"><path d="M190 258 L205 280 L190 302 L175 280 Z" fill="url(#coreG_main)"></path><path d="M190 266 L198 280 L190 294 L182 280 Z" fill="#fff" opacity=".55"></path></g><g transform="translate(144,254)"><g class="arm L"><g class="limb"><circle cx="0" cy="0" r="11" fill="url(#mtl_main)" stroke="var(--metal-3)" stroke-opacity=".5"></circle><circle cx="-3" cy="-3" r="4" fill="#fff" opacity=".45"></circle><rect x="-7" y="4" width="14" height="52" rx="7" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></rect><rect x="-4.2" y="10" width="3" height="34" rx="1.5" fill="#fff" opacity=".5"></rect><circle cx="0" cy="56" r="6" fill="var(--metal-2)"></circle><g transform="translate(0,66) rotate(180)"><g class="hand h-open"><path d="M-14 6 C-16 -10 -14 -16 -9.4 -16 C-6 -16 -4.6 -13 -4.6 -13 C-4.6 -13 -3.2 -21 0.4 -21 C4 -21 5 -13.6 5 -13.6 C5 -13.6 6.6 -17 10 -17 C14.4 -17 16 -10 14 6 C12 15 -12 15 -14 6 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".38" stroke-width="1.1" stroke-linejoin="round"></path><path d="M-9.4 -14 L-9.4 -2" stroke="var(--sh-4)" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"></path><path d="M0.2 -19 L0.2 -1" stroke="var(--sh-4)" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"></path><path d="M9.8 -15 L9.8 -2" stroke="var(--sh-4)" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"></path><path d="M-13 -9 C-13.6 -14 -11.8 -15.6 -9.4 -15.6 C-7 -15.6 -5.6 -13.6 -5.6 -10 Z" fill="var(--accent-3)" opacity=".35"></path><path d="M-3.6 -13 C-3.6 -19 -2 -20.4 0.4 -20.4 C2.8 -20.4 4.2 -18.4 4.2 -13 Z" fill="var(--accent-3)" opacity=".35"></path><path d="M6 -10.4 C6 -15.4 7.6 -16.6 10 -16.6 C12.4 -16.6 13.6 -14.6 13.4 -10.4 Z" fill="var(--accent-3)" opacity=".35"></path><path d="M-21 2 C-23 -6 -19 -10.6 -14 -9.4 L-13 4 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".38" stroke-width="1.1"></path><ellipse cx="-2" cy="2" rx="7.5" ry="4.6" fill="#fff" opacity=".5"></ellipse></g><g class="hand h-point"><path d="M-9 -8 L-9 -30 A4.6 4.6 0 0 1 0.2 -30 L0.2 -8 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></path><path d="M-8.4 -29 A4.2 4.2 0 0 1 -0.4 -29 L-0.4 -22 L-8.4 -22 Z" fill="#fff" opacity=".45"></path><path d="M-14 4 C-16 -8 -10 -14 0 -14 C10 -14 16 -8 14 4 C12 13 -12 13 -14 4 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".32"></path><path d="M2 -12 A4.6 4.6 0 0 1 11 -12 L11 -5 L2 -5 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></path><path d="M-20 1 C-22 -5 -18 -9 -13 -8 L-12 3 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></path><ellipse cx="-3" cy="-4" rx="7" ry="4.4" fill="#fff" opacity=".5"></ellipse></g></g></g></g></g><g transform="translate(236,254) scale(-1,1)"><g class="arm R"><g class="limb"><circle cx="0" cy="0" r="11" fill="url(#mtl_main)" stroke="var(--metal-3)" stroke-opacity=".5"></circle><circle cx="-3" cy="-3" r="4" fill="#fff" opacity=".45"></circle><rect x="-7" y="4" width="14" height="52" rx="7" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></rect><rect x="-4.2" y="10" width="3" height="34" rx="1.5" fill="#fff" opacity=".5"></rect><circle cx="0" cy="56" r="6" fill="var(--metal-2)"></circle><g transform="translate(0,66) rotate(180)"><g class="hand h-open"><path d="M-14 6 C-16 -10 -14 -16 -9.4 -16 C-6 -16 -4.6 -13 -4.6 -13 C-4.6 -13 -3.2 -21 0.4 -21 C4 -21 5 -13.6 5 -13.6 C5 -13.6 6.6 -17 10 -17 C14.4 -17 16 -10 14 6 C12 15 -12 15 -14 6 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".38" stroke-width="1.1" stroke-linejoin="round"></path><path d="M-9.4 -14 L-9.4 -2" stroke="var(--sh-4)" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"></path><path d="M0.2 -19 L0.2 -1" stroke="var(--sh-4)" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"></path><path d="M9.8 -15 L9.8 -2" stroke="var(--sh-4)" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"></path><path d="M-13 -9 C-13.6 -14 -11.8 -15.6 -9.4 -15.6 C-7 -15.6 -5.6 -13.6 -5.6 -10 Z" fill="var(--accent-3)" opacity=".35"></path><path d="M-3.6 -13 C-3.6 -19 -2 -20.4 0.4 -20.4 C2.8 -20.4 4.2 -18.4 4.2 -13 Z" fill="var(--accent-3)" opacity=".35"></path><path d="M6 -10.4 C6 -15.4 7.6 -16.6 10 -16.6 C12.4 -16.6 13.6 -14.6 13.4 -10.4 Z" fill="var(--accent-3)" opacity=".35"></path><path d="M-21 2 C-23 -6 -19 -10.6 -14 -9.4 L-13 4 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".38" stroke-width="1.1"></path><ellipse cx="-2" cy="2" rx="7.5" ry="4.6" fill="#fff" opacity=".5"></ellipse></g><g class="hand h-point"><path d="M-9 -8 L-9 -30 A4.6 4.6 0 0 1 0.2 -30 L0.2 -8 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></path><path d="M-8.4 -29 A4.2 4.2 0 0 1 -0.4 -29 L-0.4 -22 L-8.4 -22 Z" fill="#fff" opacity=".45"></path><path d="M-14 4 C-16 -8 -10 -14 0 -14 C10 -14 16 -8 14 4 C12 13 -12 13 -14 4 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".32"></path><path d="M2 -12 A4.6 4.6 0 0 1 11 -12 L11 -5 L2 -5 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></path><path d="M-20 1 C-22 -5 -18 -9 -13 -8 L-12 3 Z" fill="url(#shell_main)" stroke="var(--sh-4)" stroke-opacity=".3"></path><ellipse cx="-3" cy="-4" rx="7" ry="4.4" fill="#fff" opacity=".5"></ellipse></g></g></g></g></g><g class="head"><g><path d="M128 92 C112 70 108 44 118 28 C140 40 158 64 166 84 C154 84 140 87 128 92 Z" fill="url(#fin_main)" stroke="var(--sh-2)" stroke-width="3.5" stroke-linejoin="round"></path><path d="M131 84 C120 68 117 50 123 39 C138 49 150 66 156 80 C147 80 138 81 131 84 Z" fill="var(--accent-4)" opacity=".45"></path></g><g transform="translate(380,0) scale(-1,1)"><path d="M128 92 C112 70 108 44 118 28 C140 40 158 64 166 84 C154 84 140 87 128 92 Z" fill="url(#fin_main)" stroke="var(--sh-2)" stroke-width="3.5" stroke-linejoin="round"></path><path d="M131 84 C120 68 117 50 123 39 C138 49 150 66 156 80 C147 80 138 81 131 84 Z" fill="var(--accent-4)" opacity=".45"></path></g><path d="M98 138 C98 78 138 46 190 46 C242 46 282 78 282 138 C282 196 244 226 190 226 C136 226 98 196 98 138 Z" fill="url(#shell_main)"></path><g clip-path="url(#headClip_main)"><ellipse cx="244" cy="228" rx="100" ry="50" fill="var(--sh-4)" opacity=".45" filter="url(#soft_main)"></ellipse><ellipse cx="136" cy="70" rx="42" ry="19" fill="#fff" opacity=".9" filter="url(#soft_main)" transform="rotate(-24 136 70)"></ellipse><ellipse cx="110" cy="158" rx="11" ry="30" fill="#fff" opacity=".28" filter="url(#soft_main)"></ellipse></g><path d="M98 138 C98 78 138 46 190 46 C242 46 282 78 282 138 C282 196 244 226 190 226 C136 226 98 196 98 138 Z" fill="none" stroke="url(#rim_main)" stroke-width="2.4"></path><rect x="110" y="70" width="160" height="128" rx="64" fill="var(--metal-3)" opacity=".42"></rect><rect x="112" y="72" width="156" height="124" rx="62" fill="url(#visor_main)"></rect><g clip-path="url(#visorClip_main)"><ellipse cx="152" cy="84" rx="86" ry="26" fill="#fff" opacity=".12" transform="rotate(-11 152 84)"></ellipse><path d="M112 196 L160 72 L184 72 L132 202 Z" fill="#fff" opacity=".05"></path></g><rect x="112" y="72" width="156" height="124" rx="62" fill="none" stroke="var(--accent-2)" stroke-opacity=".45" stroke-width="1.6"></rect><g class="pupils"><g class="eyeset e-on"><g class="eyes-on"><ellipse cx="150" cy="129.04" rx="26" ry="30" fill="var(--visor-2)"></ellipse><ellipse cx="150" cy="129.04" rx="23" ry="27" fill="url(#iris_main)" filter="url(#glow_main)"></ellipse><ellipse cx="150" cy="131.04" rx="11" ry="13" fill="var(--visor-2)" opacity=".85"></ellipse><ellipse cx="142" cy="116.03999999999999" rx="6.4" ry="7.4" fill="#fff"></ellipse><ellipse cx="159" cy="142.04" rx="3.2" ry="3.8" fill="#fff" opacity=".7"></ellipse><ellipse cx="230" cy="129.04" rx="26" ry="30" fill="var(--visor-2)"></ellipse><ellipse cx="230" cy="129.04" rx="23" ry="27" fill="url(#iris_main)" filter="url(#glow_main)"></ellipse><ellipse cx="230" cy="131.04" rx="11" ry="13" fill="var(--visor-2)" opacity=".85"></ellipse><ellipse cx="222" cy="116.03999999999999" rx="6.4" ry="7.4" fill="#fff"></ellipse><ellipse cx="239" cy="142.04" rx="3.2" ry="3.8" fill="#fff" opacity=".7"></ellipse></g></g><g class="eyeset e-shut"><path d="M128 133.04 Q150 149.04 172 133.04" fill="none" stroke="var(--accent-4)" stroke-width="7" stroke-linecap="round"></path><path d="M208 133.04 Q230 149.04 252 133.04" fill="none" stroke="var(--accent-4)" stroke-width="7" stroke-linecap="round"></path></g><g class="eyeset e-arc" filter="url(#glow_main)"><path d="M128 139.04 Q150 107.03999999999999 172 139.04" fill="none" stroke="var(--accent-4)" stroke-width="9" stroke-linecap="round"></path><path d="M208 139.04 Q230 107.03999999999999 252 139.04" fill="none" stroke="var(--accent-4)" stroke-width="9" stroke-linecap="round"></path></g><g class="eyeset e-wide"><ellipse cx="150" cy="129.04" rx="30" ry="34" fill="var(--visor-2)"></ellipse><ellipse cx="150" cy="129.04" rx="27" ry="31" fill="url(#iris_main)" filter="url(#glow_main)"></ellipse><ellipse cx="150" cy="131.04" rx="9" ry="11" fill="var(--visor-2)" opacity=".85"></ellipse><ellipse cx="141" cy="114.03999999999999" rx="7" ry="8" fill="#fff"></ellipse><ellipse cx="230" cy="129.04" rx="30" ry="34" fill="var(--visor-2)"></ellipse><ellipse cx="230" cy="129.04" rx="27" ry="31" fill="url(#iris_main)" filter="url(#glow_main)"></ellipse><ellipse cx="230" cy="131.04" rx="9" ry="11" fill="var(--visor-2)" opacity=".85"></ellipse><ellipse cx="221" cy="114.03999999999999" rx="7" ry="8" fill="#fff"></ellipse></g></g><g class="mouth m-idle"><path d="M178 169.96 Q190 179.96 202 169.96" fill="none" stroke="var(--accent-4)" stroke-width="4" stroke-linecap="round" opacity=".92"></path></g><g class="mouth m-flat"><rect x="180" y="171.96" width="20" height="3.6" rx="1.8" fill="var(--accent-4)" opacity=".6"></rect></g><g class="mouth m-smile"><path d="M172 165.96 Q190 185.96 208 165.96" fill="none" stroke="var(--accent-4)" stroke-width="5" stroke-linecap="round"></path></g><g class="mouth m-o"><ellipse cx="190" cy="173.96" rx="8.5" ry="10" fill="var(--accent-4)" opacity=".9"></ellipse></g><g class="mouth m-talk"><rect x="178" y="166.96" width="24" height="13" rx="6.5" fill="var(--accent-4)" opacity=".92"></rect></g></g><g class="fx fx-z" fill="var(--accent-4)" font-family="Space Grotesk" font-size="17"><text x="300" y="56">z</text><text x="316" y="32" font-size="21" opacity=".7">z</text><text x="336" y="8" font-size="26" opacity=".45">z</text></g><g class="fx fx-think" fill="var(--accent-4)"><circle cx="302" cy="58" r="4" opacity=".9"></circle><circle cx="318" cy="40" r="5.4" opacity=".6"></circle><circle cx="337" cy="20" r="7" opacity=".35"></circle></g></g></svg>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<div class="ov" id="ov">
+  <div class="modal">
+    <button class="modal-close" id="modalClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="15" height="15"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-art" id="modalArt"></div>
+    <div class="modal-in">
+      <h3 id="mTitle"></h3>
+      <p class="modal-desc" id="mDesc"></p>
+      <span class="mlabel" id="mL1">Built with</span>
+      <div class="tag-row" id="mTags"></div>
+      <div class="mgap"></div>
+      <span class="mlabel" id="mL2">Categories</span>
+      <p class="mcats" id="mCats"></p>
+      <a href="#" target="_blank" rel="noopener" class="mlink" id="mLink">View on GitHub →</a>
+    </div>
+  </div>
+</div>
+<script>
+var PROJECTS = [{"name": "Multimodal Medical Diagnosis — CXR, CT & Cough", "url": "https://github.com/Fa-Abdullah/Multimodal-Medical-Diagnosis-CXR-CT-Cough", "desc": "Fuses chest X-ray, CT, and cough-audio signals in one CNN pipeline to classify four respiratory conditions, with Grad-CAM and LIME explaining every prediction.", "tech": ["TensorFlow", "CNN Fusion", "Grad-CAM", "LIME"], "cats": ["multi", "dl", "cv", "speech"], "desc_ar": "يدمج بين صور الأشعة (X-ray) والـ CT وتسجيلات صوت الكحة في نموذج CNN واحد لتصنيف أربع حالات تنفسية، مع Grad-CAM وLIME لتفسير كل قرار."}, {"name": "OpenCV Contours — Internal vs External", "url": "https://github.com/Fa-Abdullah/OpenCV-Contours-Internal-External", "desc": "Compares edge-based, hierarchy-aware, and HSV-driven contour detection to tell external shapes apart from internal ones.", "tech": ["OpenCV", "NumPy", "Matplotlib"], "cats": ["cv"], "desc_ar": "يقارن بين طرق مختلفة لاكتشاف الـ contours بالـ OpenCV عشان يفرّق بين الأشكال الخارجية والداخلية في الصورة."}, {"name": "HR AI Assistant", "url": "https://github.com/Fa-Abdullah/HR-AI-Assistant", "desc": "A rule-based recruitment platform that parses CVs, infers job roles, and scores candidates against openings — built without an LLM, on purpose, for transparency and offline use.", "tech": ["Django", "PostgreSQL", "TF-IDF"], "cats": ["nlp", "web"], "desc_ar": "منصة توظيف تعتمد على قواعد واضحة (rule-based) بدل الـ LLM، بتقرأ الـ CVs وتستنتج الوظيفة المناسبة وتقيّم المتقدمين — عشان تفضل شفافة وتشتغل offline."}, {"name": "Intel Image Classification — CNN Tuning", "url": "https://github.com/Fa-Abdullah/Intel-Image-Classification-CNN-Hyperparameter-Tuning", "desc": "A tuned CNN classifies six natural scene categories, using Keras Tuner's Hyperband search to pick the best architecture and regularization.", "tech": ["TensorFlow", "Keras Tuner", "CNN"], "cats": ["cv", "dl"], "desc_ar": "نموذج CNN متضبط بيصنّف ست مناظر طبيعية مختلفة، باستخدام Keras Tuner للبحث عن أفضل معمارية وإعدادات."}, {"name": "Flask Emotion Detection", "url": "https://github.com/Fa-Abdullah/Flask-Emotion-Detection", "desc": "A small Flask API that reads the dominant emotion out of a sentence using IBM Watson's NLP emotion model.", "tech": ["Flask", "IBM Watson NLP"], "cats": ["nlp", "web"], "desc_ar": "API بسيط بـ Flask بيقرأ المشاعر المسيطرة في أي جملة باستخدام نموذج IBM Watson للـ NLP."}, {"name": "Web Image Captioner", "url": "https://github.com/Fa-Abdullah/Web-Image-Captioner", "desc": "Scrapes every image off a webpage and captions each one automatically with BLIP, saving results for indexing or accessibility use.", "tech": ["BLIP", "BeautifulSoup", "Transformers"], "cats": ["cv", "nlp"], "desc_ar": "بيسحب كل الصور من صفحة ويب ويكتب وصف تلقائي لكل واحدة بـ BLIP، وبيحفظ النتائج للاستخدام أو الفهرسة لاحقًا."}, {"name": "ResNet18 Image Classification", "url": "https://github.com/Fa-Abdullah/ResNet18-Image-Classification", "desc": "A Gradio app wrapped around a pretrained ResNet18 for quick top-3 ImageNet predictions on any uploaded photo.", "tech": ["PyTorch", "ResNet18", "Gradio"], "cats": ["cv", "dl"], "desc_ar": "تطبيق Gradio حوالين نموذج ResNet18 جاهز، بيدي أفضل 3 توقعات لأي صورة بترفعها."}, {"name": "BLIP Captioning + Arabic Translation", "url": "https://github.com/Fa-Abdullah/BLIP-Image-Captioning-with-English-Arabic-Translation", "desc": "Generates an English caption for an image with BLIP, then translates it into Arabic in the same interface.", "tech": ["BLIP", "Hugging Face", "Translation"], "cats": ["cv", "nlp"], "desc_ar": "بيكتب وصف إنجليزي للصورة بـ BLIP، وبعدين يترجمه للعربي في نفس الواجهة."}, {"name": "BLIP Captioning & VQA", "url": "https://github.com/Fa-Abdullah/BLIP-Image-Captioning-Translation", "desc": "Pairs BLIP-base captioning with BLIP-large visual question answering, so one image can be described or interrogated directly.", "tech": ["BLIP", "PyTorch", "Transformers"], "cats": ["cv", "nlp"], "desc_ar": "بيجمع بين BLIP-base للوصف وBLIP-large للإجابة على أسئلة عن الصورة مباشرة."}, {"name": "Terminal Chatbot — BlenderBot", "url": "https://github.com/Fa-Abdullah/Terminal-Chatbot-using-BlenderBot", "desc": "A command-line conversational agent built on Facebook's BlenderBot that tracks chat history for more coherent replies.", "tech": ["BlenderBot", "Transformers", "PyTorch"], "cats": ["nlp", "genai"], "desc_ar": "شات بوت في الـ terminal مبني على BlenderBot من Facebook، بيحتفظ بسياق المحادثة عشان ردوده تبقى أكتر منطقية."}, {"name": "Generative AI Image Pipeline", "url": "https://github.com/Fa-Abdullah/Generative-AI-Image-Generation-Pipeline", "desc": "An end-to-end Stable Diffusion pipeline — Flickr30k preprocessing, CLIP/BLEU/FID evaluation, and a FastAPI + Streamlit app with MLOps tracking.", "tech": ["Stable Diffusion", "Diffusers", "FastAPI", "Streamlit"], "cats": ["genai", "cv", "web"], "desc_ar": "Pipeline كامل بـ Stable Diffusion — من تجهيز بيانات Flickr30k، للتقييم بـ CLIP وBLEU وFID، لتطبيق FastAPI + Streamlit مع تتبع MLOps."}, {"name": "RAG System in Java — Milvus", "url": "https://github.com/Fa-Abdullah/rag-milvus-java", "desc": "A Java-based RAG pipeline that retrieves context from a document store and generates grounded answers through OpenRouter or OpenAI, backed by Milvus.", "tech": ["Java", "LangChain4j", "Milvus", "Docker"], "cats": ["rag", "genai"], "desc_ar": "نظام RAG مكتوب بالـ Java، بيسترجع سياق من مخزن مستندات ويولّد إجابات مبنية عليه عن طريق OpenRouter أو OpenAI، وبيستخدم Milvus كقاعدة متجهات."}, {"name": "Kanban Board", "url": "https://github.com/Fa-Abdullah/Kanban-Board", "desc": "A dependency-free, drag-and-drop Kanban board with local-storage persistence, built in vanilla JavaScript.", "tech": ["HTML", "CSS", "JavaScript"], "cats": ["web"], "desc_ar": "لوحة Kanban بالسحب والإفلات، من غير أي مكتبات خارجية، وبتحفظ حالتها في الـ local storage."}, {"name": "NLP Emotion Detection — Web App", "url": "https://github.com/Fa-Abdullah/nlp-emotion-detection", "desc": "A lightweight web app that returns live emotion analysis on any text a visitor types, over AJAX to a Python backend.", "tech": ["Python NLP", "Bootstrap", "AJAX"], "cats": ["nlp", "web"], "desc_ar": "تطبيق ويب بسيط بيرجع تحليل مشاعر لحظي لأي نص بتكتبه، عن طريق AJAX متصل بباك إند بايثون."}, {"name": "Shopping Cart for Cars", "url": "https://github.com/Fa-Abdullah/ShoppingCart-for-Cars", "desc": "A React storefront for browsing cars and managing a persistent shopping cart through Context API and local storage.", "tech": ["React", "Context API", "Bootstrap"], "cats": ["web"], "desc_ar": "متجر React لتصفح العربيات، مع سلة مشتريات ثابتة عن طريق Context API والـ local storage."}, {"name": "Appie — Responsive Website", "url": "https://github.com/Fa-Abdullah/Appie-Responsive-Website", "desc": "A fully responsive multi-section landing page — hero through pricing to blog — built from scratch in plain HTML and CSS.", "tech": ["HTML", "CSS", "Flexbox/Grid"], "cats": ["web"], "desc_ar": "صفحة هبوط متعددة الأقسام ومتجاوبة بالكامل — من الـ hero للـ pricing للـ blog — اتبنت من الصفر بـ HTML وCSS بس."}, {"name": "MERN Todo — Backend", "url": "https://github.com/Fa-Abdullah/MERN-ToDo-Web-app-Backend", "desc": "The REST API and MongoDB layer behind a full-stack todo app, handling auth, profiles, and task CRUD.", "tech": ["Node.js", "Express", "MongoDB"], "cats": ["web"], "desc_ar": "طبقة الـ REST API والـ MongoDB خلف تطبيق todo متكامل، بتتعامل مع تسجيل الدخول والبروفايلات والمهام."}, {"name": "MERN Todo — Frontend", "url": "https://github.com/Fa-Abdullah/MERN-ToDo-Web-app-Frontend", "desc": "A React client for the MERN todo app with authentication, task filtering, dark/light themes, and Arabic/English support.", "tech": ["React", "Axios", "Bootstrap"], "cats": ["web"], "desc_ar": "واجهة React لتطبيق الـ MERN todo، فيها تسجيل دخول وفلترة مهام ووضع فاتح/غامق ودعم عربي/إنجليزي."}, {"name": "Audio Transcription & Summarization", "url": "https://github.com/Fa-Abdullah/audio-transcription-summarization", "desc": "Chains Whisper speech-to-text with BART summarization to turn a raw recording into a short written summary in one pass.", "tech": ["Whisper", "BART", "PyTorch"], "cats": ["speech", "nlp"], "desc_ar": "بيربط Whisper لتحويل الصوت لنص مع BART لتلخيصه، فيحول أي تسجيل صوتي لملخص مكتوب في خطوة واحدة."}, {"name": "Vision Transformers — Detection + Depth", "url": "https://github.com/Fa-Abdullah/vision-transformers-object-detection-depth-estimation", "desc": "Runs DETR object detection and DPT depth estimation on the same image and overlays both outputs into one scene view.", "tech": ["DETR", "DPT", "Transformers"], "cats": ["cv", "dl"], "desc_ar": "بيشغل DETR لاكتشاف الأجسام وDPT لتقدير العمق على نفس الصورة، ويدمج الاتنين في مشهد واحد."}, {"name": "Rent Price Prediction — Neural Network", "url": "https://github.com/Fa-Abdullah/Rent-price-prediction-neural-network", "desc": "A fully connected neural network predicts monthly rent from 18 property features, tuned with early stopping.", "tech": ["TensorFlow", "Keras", "Regression"], "cats": ["dl", "ml"], "desc_ar": "شبكة عصبية متصلة بالكامل بتتوقع الإيجار الشهري من 18 خاصية للعقار، بمنطق early stopping."}, {"name": "English → Hindi Machine Translation", "url": "https://github.com/Fa-Abdullah/english-to-hindi-neural-machine-translation-seq2seq", "desc": "An encoder–decoder LSTM trained on ~40K TED Talk sentence pairs translates English into Hindi.", "tech": ["TensorFlow", "LSTM", "Seq2Seq"], "cats": ["nlp", "dl"], "desc_ar": "نموذج encoder-decoder بالـ LSTM اتدرب على حوالي 40 ألف جملة من TED Talks عشان يترجم من الإنجليزي للهندي."}, {"name": "Sign Language Recognition — CNN", "url": "https://github.com/Fa-Abdullah/sign-language-recognition-cnn", "desc": "A CNN trained on Sign Language MNIST recognizes 24 American Sign Language letters from a single hand image.", "tech": ["TensorFlow", "CNN", "Data Augmentation"], "cats": ["cv", "dl"], "desc_ar": "نموذج CNN اتدرب على Sign Language MNIST عشان يتعرف على 24 حرف من لغة الإشارة الأمريكية من صورة يد واحدة."}, {"name": "Stroke Prediction — Neural Network", "url": "https://github.com/Fa-Abdullah/stroke-prediction-neural-network", "desc": "A binary classification neural network estimates stroke risk from patient health records at roughly 93% test accuracy.", "tech": ["TensorFlow", "Keras", "Healthcare ML"], "cats": ["dl", "ml"], "desc_ar": "شبكة عصبية لتصنيف ثنائي بتقدّر خطر السكتة الدماغية من بيانات المريض الصحية، بدقة حوالي 93%."}, {"name": "GANs for Face Generation", "url": "https://github.com/Fa-Abdullah/GANs-for-Face-Image-Generation", "desc": "A DCGAN trained on 50K celebrity faces learns to generate realistic 64×64 portraits from random noise.", "tech": ["PyTorch", "DCGAN", "CUDA"], "cats": ["genai", "dl", "cv"], "desc_ar": "شبكة DCGAN اتدربت على 50 ألف صورة وجوه مشاهير عشان تولّد بورتريهات واقعية 64×64 من ضوضاء عشوائية."}, {"name": "MNIST Hyperparameter Optimization", "url": "https://github.com/Fa-Abdullah/MNIST-Hyperparameter-Optimization", "desc": "Compares Grid Search against Random Search for tuning an MLP on MNIST digits, on both accuracy and search efficiency.", "tech": ["TensorFlow", "Scikit-learn", "SciKeras"], "cats": ["ml", "dl"], "desc_ar": "مقارنة بين Grid Search وRandom Search لضبط MLP على أرقام MNIST، من ناحية الدقة وكفاءة البحث."}, {"name": "Tolerant Information Retrieval Engine", "url": "https://github.com/Fa-Abdullah/Information-Retrieval-Search-Engine", "desc": "A tolerant search engine over 1,000 scraped books, combining inverted and positional indexes with Soundex and edit-distance spelling correction.", "tech": ["Python", "BeautifulSoup", "NLTK"], "cats": ["nlp"], "desc_ar": "محرك بحث متسامح مع الأخطاء على 1000 كتاب مسحوبين من الويب، بيجمع بين indexes معكوسة وموضعية مع تصحيح إملائي بـ Soundex وedit-distance."}, {"name": "ADHD Voice Assistant — Kawkaby", "url": "https://github.com/Fa-Abdullah/ADHD_Voice_Assistant", "desc": "The core assistant behind Kawkaby, my graduation project — reads a child's emotional state from speech and responds with a personalized exercise and reward.", "tech": ["Whisper", "LangChain", "OpenRouter", "Gradio"], "cats": ["rag", "speech", "genai"], "desc_ar": "المساعد الأساسي وراء كوكبي، مشروع تخرجي — بيقرأ الحالة النفسية للطفل من كلامه ويرد بتمرين ومكافأة مخصصة له."}, {"name": "Hand & Body Pose Detection", "url": "https://github.com/Fa-Abdullah/Hand-Pose-Detection-MediaPipe", "desc": "Tracks hand and body landmarks in real time to measure elbow angle and posture, logging every reading to CSV.", "tech": ["MediaPipe", "OpenCV", "NumPy"], "cats": ["cv"], "desc_ar": "بيتتبع نقاط اليد والجسم لحظيًا عشان يقيس زاوية الكوع والوضعية، ويسجل كل قراءة في CSV."}, {"name": "Pegasus Paraphrase — Fine-Tuning", "url": "https://github.com/Fa-Abdullah/Pegasus-Paraphrase-FineTuning", "desc": "Fine-tunes Parrot, Flan-T5, and Pegasus side-by-side on 20K ChatGPT paraphrase pairs to compare rewriting quality.", "tech": ["Hugging Face Trainer", "T5", "Pegasus"], "cats": ["genai", "nlp"], "desc_ar": "بيعمل fine-tuning لـ Parrot وFlan-T5 وPegasus مع بعض على 20 ألف زوج جمل بارافريز من ChatGPT عشان يقارن جودة إعادة الصياغة."}, {"name": "Pegasus Paraphrase Generator", "url": "https://github.com/Fa-Abdullah/Pegasus-Paraphrase-Text-Augmentation", "desc": "A Streamlit tool that generates several paraphrased versions of any sentence with adjustable beam search.", "tech": ["Pegasus", "Streamlit", "Beam Search"], "cats": ["genai", "nlp", "web"], "desc_ar": "أداة Streamlit بتولّد كذا نسخة معاد صياغتها لأي جملة، بنموذج Pegasus متدرب وbeam search قابل للتعديل."}, {"name": "Voice Chatbot — Whisper + OpenRouter", "url": "https://github.com/Fa-Abdullah/Voice-Chatbot-Whisper-OpenRouter", "desc": "A Streamlit voice chatbot that transcribes speech with Whisper, replies through an OpenRouter LLM, and speaks the answer back with gTTS.", "tech": ["Whisper", "OpenRouter", "gTTS"], "cats": ["rag", "speech", "genai", "web"], "desc_ar": "شات بوت صوتي بـ Streamlit، بيحول كلامك لنص بـ Whisper، ويرد عن طريق LLM من OpenRouter، وينطق الرد بـ gTTS."}, {"name": "Arabic Voice Assistant — Dental Clinic", "url": "https://github.com/Fa-Abdullah/arabic_voice_assistant_for_clinic", "desc": "An Arabic-speaking receptionist for a dental clinic that handles appointment questions by voice or text with Vosk and an LLM.", "tech": ["Vosk", "OpenRouter", "Streamlit"], "cats": ["rag", "speech", "genai", "web"], "desc_ar": "موظفة استقبال بتتكلم عربي لعيادة أسنان، بترد على أسئلة المواعيد بالصوت أو الكتابة باستخدام Vosk وLLM."}, {"name": "RAG System — Gemini + Hybrid Search", "url": "https://github.com/Fa-Abdullah/RAG-Gemini-FAISS", "desc": "A hybrid-search RAG system — dense embeddings plus BM25 and cross-encoder reranking — answers questions over PDFs with Gemini.", "tech": ["Gemini", "ChromaDB", "BM25", "Gradio"], "cats": ["rag", "genai", "web"], "desc_ar": "نظام RAG بيدمج بحث دلالي مع BM25 وreranking عشان يجاوب على أسئلة من ملفات PDF باستخدام Gemini."}, {"name": "Transformer from Scratch", "url": "https://github.com/Fa-Abdullah/Transformer-from-Scratch-for-Sentiment-Analysis", "desc": "A from-scratch PyTorch implementation of attention, multi-head attention, and transformer blocks, trained on IMDB sentiment classification.", "tech": ["PyTorch", "Self-Attention", "Transformers"], "cats": ["nlp", "dl"], "desc_ar": "تنفيذ كامل لآلية الـ attention والـ multi-head attention وبلوكات الـ transformer من الصفر بالـ PyTorch، اتدرب على تصنيف مشاعر IMDB."}, {"name": "Emotion Detection — Random Forest + TF-IDF", "url": "https://github.com/Fa-Abdullah/Emotion-Detection-6Classes-RF-TFIDF", "desc": "A Random Forest classifier reads six emotions out of text through a Streamlit interface, after a full TF-IDF and lemmatization pipeline.", "tech": ["Random Forest", "TF-IDF", "Streamlit"], "cats": ["nlp", "ml", "web"], "desc_ar": "نموذج Random Forest بيقرأ ست مشاعر من النص عن طريق واجهة Streamlit، بعد pipeline كامل من TF-IDF والـ lemmatization."}, {"name": "Arabic Sentiment — Twitter", "url": "https://github.com/Fa-Abdullah/Arabic-Sentiment-Twitter-NaiveBayes", "desc": "Classifies Arabic tweets as positive or negative with Naive Bayes, after a dedicated Arabic text-normalization pipeline.", "tech": ["Naive Bayes", "Arabic NLP"], "cats": ["nlp", "ml"], "desc_ar": "بيصنّف تغريدات عربي لإيجابية أو سلبية بـ Naive Bayes، بعد pipeline مخصص لتطبيع النص العربي."}, {"name": "Logistic Regression — Diabetes, From Scratch", "url": "https://github.com/Fa-Abdullah/Logistic-Regression-Diabetes-From-Scratch", "desc": "A hand-written gradient-descent logistic regression is benchmarked against scikit-learn on the PIMA diabetes dataset.", "tech": ["NumPy", "SciPy", "Logistic Regression"], "cats": ["ml"], "desc_ar": "انحدار لوجستي مكتوب بالكامل باستخدام gradient descent، اتقارن بمكتبة scikit-learn على بيانات PIMA للسكري."}, {"name": "Iris — Six Models Compared", "url": "https://github.com/Fa-Abdullah/Iris-6-Models-Classification", "desc": "Six classification models — from logistic regression to XGBoost — are tuned and compared on the classic Iris dataset.", "tech": ["Scikit-learn", "XGBoost", "GridSearchCV"], "cats": ["ml"], "desc_ar": "ست نماذج تصنيف — من الانحدار اللوجستي لـ XGBoost — اتضبطت واتقارنت على بيانات Iris الكلاسيكية."}, {"name": "Emotion Detection — Multi-Head Attention from Scratch", "url": "https://github.com/Fa-Abdullah/Emotion_Detection_MHA_from_Scratch", "desc": "A custom multi-head self-attention layer, built without any transformer library, powers a full sentiment classification pipeline.", "tech": ["PyTorch", "Self-Attention", "NLP"], "cats": ["nlp", "dl"], "desc_ar": "طبقة multi-head self-attention مكتوبة من الصفر من غير أي مكتبة transformers، بتشغّل pipeline كامل لتصنيف المشاعر."}, {"name": "Smart Product Advisor", "url": "https://github.com/Fa-Abdullah/Smart_Product_Advisor", "desc": "500K+ Amazon reviews feed four ML models, four deep learning architectures, and a Groq LLM that summarizes reviews and answers shopper questions.", "tech": ["Groq LLM", "Sentence Transformers", "LSTM"], "cats": ["genai", "nlp", "ml", "dl", "web"], "desc_ar": "أكتر من 500 ألف تقييم من أمازون بتغذي أربع نماذج ML وأربع معماريات deep learning، مع LLM من Groq بيلخص المراجعات ويجاوب على أسئلة المتسوقين."}, {"name": "AI Video Content Moderator", "url": "https://github.com/Fa-Abdullah/AI-Video-Content-Moderator", "desc": "Detects and blurs explicit visual content with YOLOv8 while Faster-Whisper flags offensive speech, producing one moderation report per video.", "tech": ["YOLOv8", "Faster-Whisper", "Gradio"], "cats": ["cv", "speech", "multi", "web"], "desc_ar": "بيكتشف ويطمس المحتوى المرئي الحساس بـ YOLOv8، وFaster-Whisper بيرصد الكلام المسيء، وبيطلع تقرير مراجعة واحد لكل فيديو."}, {"name": "PDF Law Extractor — OCR", "url": "https://github.com/Fa-Abdullah/PDF-Law-Extractor-OCR", "desc": "Extracts and OCRs Saudi legal PDFs, then parses parts, chapters, and articles into structured JSON.", "tech": ["PyMuPDF", "Tesseract OCR"], "cats": ["nlp", "cv"], "desc_ar": "بيستخرج ويعمل OCR لملفات قانونية سعودية بصيغة PDF، وبعدين يحلل الأبواب والفصول والمواد لبيانات JSON منظمة."}, {"name": "Customer Segmentation — KMeans & DBSCAN", "url": "https://github.com/Fa-Abdullah/Customer-Segmentation-KMeans-DBSCAN", "desc": "Groups customers by spending and campaign behavior using K-Means and DBSCAN, visualized through PCA.", "tech": ["K-Means", "DBSCAN", "PCA"], "cats": ["ml"], "desc_ar": "بيقسّم العملاء حسب الإنفاق والتفاعل مع الحملات باستخدام K-Means وDBSCAN، ومتصوَّر بـ PCA."}, {"name": "News Classification — TF-IDF", "url": "https://github.com/Fa-Abdullah/News-Classification-TFIDF", "desc": "Sorts roughly 18,000 news articles into 20 topics using TF-IDF features and logistic regression.", "tech": ["TF-IDF", "Logistic Regression"], "cats": ["nlp", "ml"], "desc_ar": "بيصنّف حوالي 18 ألف مقال إخباري لـ 20 موضوع مختلف باستخدام خصائص TF-IDF وانحدار لوجستي."}, {"name": "Q-Learning Grid World", "url": "https://github.com/Fa-Abdullah/Q-Learning-Grid-World", "desc": "A tabular Q-learning agent finds the shortest obstacle-free path across a 5×5 grid using epsilon-greedy exploration.", "tech": ["Q-Learning", "Python"], "cats": ["rl"], "desc_ar": "عميل Q-learning بيلاقي أقصر طريق خالي من العوائق في شبكة 5×5 باستخدام استكشاف epsilon-greedy."}, {"name": "DQN Traffic Control", "url": "https://github.com/Fa-Abdullah/DQN-Traffic-Control", "desc": "A Deep Q-Network learns to switch a four-way traffic light to minimize queue lengths, outperforming a random policy.", "tech": ["PyTorch", "DQN", "Experience Replay"], "cats": ["rl", "dl"], "desc_ar": "شبكة Deep Q-Network بتتعلم تتحكم في إشارة مرور رباعية عشان تقلل طول الطوابير، وبتتفوق على سياسة عشوائية."}, {"name": "Sales Prediction — Full Pipeline", "url": "https://github.com/Fa-Abdullah/Sales-Prediction-Full-Pipeline", "desc": "A full sales-forecasting pipeline — cleaning, feature engineering, six regression models — with log-transformed targets and cross-validation.", "tech": ["XGBoost", "Scikit-learn", "Feature Engineering"], "cats": ["ml"], "desc_ar": "Pipeline كامل للتنبؤ بالمبيعات — تنظيف بيانات، هندسة خصائص، وست نماذج انحدار — مع log transformation وcross-validation."}, {"name": "DEPI Sales Prediction", "url": "https://github.com/Fa-Abdullah/DEPI-Sales-Prediction", "desc": "Eight regression models compete to forecast retail sales after thorough EDA and feature engineering.", "tech": ["XGBoost", "Scikit-learn", "EDA"], "cats": ["ml"], "desc_ar": "ثمانية نماذج انحدار بتتنافس على توقع مبيعات التجزئة بعد تحليل استكشافي وهندسة خصائص شاملة."}, {"name": "Hotel Booking Cancellation Prediction", "url": "https://github.com/Fa-Abdullah/hotel_cancellation_prediction", "desc": "Ten models, three scalers, and five outlier-detection methods are benchmarked to predict hotel cancellations at ~90% accuracy.", "tech": ["Random Forest", "GridSearchCV", "Scikit-learn"], "cats": ["ml"], "desc_ar": "عشر نماذج وثلاث طرق scaling وخمس طرق لاكتشاف القيم الشاذة، اتقارنوا للتنبؤ بإلغاء حجوزات الفنادق بدقة حوالي 90%."}, {"name": "RAG System — Hybrid Search", "url": "https://github.com/Fa-Abdullah/RAG-System-Hybrid-Search", "desc": "Combines semantic and BM25 retrieval with cross-encoder reranking to answer questions from PDFs while minimizing hallucination.", "tech": ["ChromaDB", "BM25", "Gradio"], "cats": ["rag", "genai", "web"], "desc_ar": "بيجمع بين البحث الدلالي وBM25 مع reranking عشان يجاوب على أسئلة من ملفات PDF مع تقليل الـ hallucination."}, {"name": "AI Push-Up Correction", "url": "https://github.com/Fa-Abdullah/Pushup_Correction", "desc": "Tracks 33 body landmarks in real time to classify each push-up rep as correct or incorrect with a 96%-accurate Random Forest model.", "tech": ["MediaPipe", "OpenCV", "Random Forest"], "cats": ["cv", "ml"], "desc_ar": "بيتتبع 33 نقطة على الجسم لحظيًا عشان يصنّف كل تمرين ضغط صح أو غلط، بنموذج Random Forest بدقة 96%."}, {"name": "Arabic Professional Text on Image", "url": "https://github.com/Fa-Abdullah/Arabic-Professional-Text-on-Image", "desc": "Solves Arabic RTL rendering on images — smart line wrapping, mixed-script segmentation, 21 bundled fonts — through a Gradio interface.", "tech": ["Pillow", "Gradio", "Arabic Typography"], "cats": ["cv", "web"], "desc_ar": "بيحل مشكلة عرض النص العربي RTL على الصور — التفاف سطور ذكي، فصل النصوص المختلطة، و21 خط مدمج — من خلال واجهة Gradio."}];
+/* =========================================================
+   DATA
+   ========================================================= */
+var CATS = {
+  genai:{en:"Generative AI", ar:"ذكاء اصطناعي توليدي"},
+  nlp:  {en:"NLP & LLMs",    ar:"معالجة اللغة والـ LLMs"},
+  cv:   {en:"Computer Vision",ar:"الرؤية الحاسوبية"},
+  rag:  {en:"RAG & Assistants",ar:"RAG والمساعدين"},
+  speech:{en:"Speech & Audio",ar:"الصوت والكلام"},
+  ml:   {en:"Machine Learning",ar:"تعلّم الآلة"},
+  dl:   {en:"Deep Learning",  ar:"التعلّم العميق"},
+  multi:{en:"Multimodal AI",  ar:"متعدد الوسائط"},
+  rl:   {en:"Reinforcement Learning",ar:"التعلّم المعزز"},
+  web:  {en:"Web Development",ar:"تطوير الويب"}
+};
+
+var CERTS = [
+ {n:"Building LLM Applications with Prompt Engineering", i:"NVIDIA", g:"nvidia", d:"Jan 2025", da:"يناير 2025", u:"https://learn.nvidia.com/certificates?id=v4rq1bLWQO-q2Ymc5WeYfw"},
+ {n:"Fundamentals of Deep Learning", i:"NVIDIA", g:"nvidia", d:"Apr 2025", da:"أبريل 2025", u:"https://learn.nvidia.com/certificates?id=1tO0Ys3ITkGJkXM3sgBKrQ"},
+ {n:"Generative AI and LLMs: Architecture and Data Preparation", i:"IBM", g:"ibm", d:"Aug 2025", da:"أغسطس 2025", u:"https://www.coursera.org/account/accomplishments/records/CH2ZUGH4KM3Y"},
+ {n:"Deep Learning Essentials with Keras", i:"IBM", g:"ibm", d:"Aug 2025", da:"أغسطس 2025", u:"https://www.credly.com/badges/c84b0877-4674-4e66-896f-625a9191cfb5"},
+ {n:"Introduction to Deep Learning & Neural Networks with Keras", i:"IBM", g:"ibm", d:"Aug 2025", da:"أغسطس 2025", u:"https://www.coursera.org/account/accomplishments/records/5CC3OH04U8EC"},
+ {n:"Machine Learning with Python (V2)", i:"IBM", g:"ibm", d:"Aug 2025", da:"أغسطس 2025", u:"https://www.credly.com/badges/d080df7f-fbff-47bd-9783-bbc1afa0affb"},
+ {n:"Machine Learning with Python", i:"IBM", g:"ibm", d:"Aug 2025", da:"أغسطس 2025", u:"https://www.coursera.org/account/accomplishments/records/97X6M9AR0CSR"},
+ {n:"Data Analysis with Python", i:"IBM", g:"ibm", d:"Aug 2025", da:"أغسطس 2025", u:"https://www.coursera.org/account/accomplishments/records/OY8CG6LA3PVA"},
+ {n:"Building Generative AI-Powered Applications with Python", i:"IBM", g:"ibm", d:"Jul 2025", da:"يوليو 2025", u:"https://www.credly.com/badges/607db614-d337-4588-b6fb-5168afbf8c75"},
+ {n:"Developing AI Applications with Python and Flask", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.coursera.org/account/accomplishments/records/LCORPHUWBVMP"},
+ {n:"Python Project for AI and Application Development", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.credly.com/badges/93c14f7a-aba9-4929-9ea1-db6138606f90"},
+ {n:"Python for Data Science and AI", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.credly.com/badges/d7b8c152-d538-40be-911f-3ea444ef24ae"},
+ {n:"Python for Data Science, AI & Development", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.coursera.org/account/accomplishments/records/T921WOBX32IW"},
+ {n:"Generative AI: Prompt Engineering", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.credly.com/badges/73f98703-d0ba-4b0e-8bbc-935d9421faf7"},
+ {n:"Generative AI: Prompt Engineering Basics", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.coursera.org/account/accomplishments/records/0G8FX8UB3BVU"},
+ {n:"Generative AI Essentials", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.credly.com/badges/fee2e13f-198d-4d37-b553-dd3266e3f57c"},
+ {n:"Generative AI: Introduction and Applications", i:"IBM", g:"ibm", d:"Apr 2025", da:"أبريل 2025", u:"https://www.coursera.org/account/accomplishments/records/6LN3MLZ8MKFW"},
+ {n:"Artificial Intelligence Essentials (V2)", i:"IBM", g:"ibm", d:"Mar 2025", da:"مارس 2025", u:"https://www.credly.com/badges/7c1a121b-74b0-47ec-bdad-29238556fe6d"},
+ {n:"Introduction to Artificial Intelligence (AI)", i:"IBM", g:"ibm", d:"Mar 2025", da:"مارس 2025", u:"https://www.coursera.org/account/accomplishments/records/TZHLJZ2D36KK"},
+ {n:"NLP Training", i:"Namasoft", g:"other", d:"2023", da:"2023", u:""}
+];
+
+var SKILLS = [
+ {t:{en:"Generative AI & LLMs",ar:"الذكاء الاصطناعي التوليدي والـ LLMs"}, c:"genai",
+  k:["LangChain","RAG","Prompt Engineering","GPT / Gemini / LLaMA","OpenRouter","Groq","Diffusers"]},
+ {t:{en:"NLP",ar:"معالجة اللغة الطبيعية"}, c:"nlp",
+  k:["Transformers","NLTK","TF-IDF / BM25","Attention from scratch","Arabic NLP","Seq2Seq"]},
+ {t:{en:"Computer Vision",ar:"الرؤية الحاسوبية"}, c:"cv",
+  k:["OpenCV","MediaPipe","YOLOv8","ViT / DETR","GANs","Grad-CAM"]},
+ {t:{en:"Machine & Deep Learning",ar:"تعلّم الآلة والتعلّم العميق"}, c:"ml",
+  k:["PyTorch","TensorFlow / Keras","scikit-learn","XGBoost","Hyperparameter tuning"]},
+ {t:{en:"Speech & Audio",ar:"الصوت والكلام"}, c:"speech",
+  k:["Whisper","Faster-Whisper","Vosk","gTTS"]},
+ {t:{en:"Web & Delivery",ar:"الويب والتسليم"}, c:"web",
+  k:["Django","FastAPI","Streamlit","Gradio","React","PostgreSQL / ChromaDB"]}
+];
+
+var MARQUEE = ["Generative AI","RAG","Computer Vision","LLMs","PyTorch","MediaPipe","Whisper","LangChain",
+  "TensorFlow","Transformers","YOLOv8","Django","Gradio","ChromaDB"];
+
+var UI = {
+  en:{ all:"All", more:"Show more projects", moreSub:"Showing {a} of {b} projects", moreGo:"Load 12 more",
+       allDone:"All {b} projects are showing", builtWith:"Built with", cats:"Categories", github:"View on GitHub →",
+       verify:"Verify", noLink:"Certificate on file", copied:"Email copied ✦", skHint:"See the projects →",
+       certAll:"All", scroll:"Scroll", projects:"projects" },
+  ar:{ all:"الكل", more:"اعرض مشاريع أكتر", moreSub:"ظاهر {a} من {b} مشروع", moreGo:"حمّل 12 كمان",
+       allDone:"كل الـ {b} مشروع ظاهرين", builtWith:"اتبنى بـ", cats:"التصنيفات", github:"شوف الكود على GitHub ←",
+       verify:"تحقق", noLink:"الشهادة محفوظة", copied:"الإيميل اتنسخ ✦", skHint:"شوف المشاريع ←",
+       certAll:"الكل", scroll:"انزل", projects:"مشروع" }
+};
+
+var lang = 'en';
+var T = function(k){ return UI[lang][k]; };
+
+/* =========================================================
+   GENERATIVE CARD ART  (deterministic per project)
+   ========================================================= */
+function hash(str){ var h=2166136261; for(var i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619);} return h>>>0; }
+function rngFrom(seed){ var s=seed||1; return function(){ s=(s*1664525+1013904223)>>>0; return s/4294967296; }; }
+
+function artSVG(name, tall){
+  var h = hash(name), r = rngFrom(h), kind = h % 5;
+  var W = 400, H = tall ? 300 : 160, o = '';
+  var gid = 'g'+(h%99999);
+  o += '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">';
+  o += '<defs><linearGradient id="'+gid+'" x1="0" y1="0" x2="1" y2="1">'+
+       '<stop offset="0" stop-color="var(--accent-2)"/><stop offset="1" stop-color="var(--accent)"/></linearGradient></defs>';
+  o += '<rect width="'+W+'" height="'+H+'" fill="url(#'+gid+')" opacity="0.10"/>';
+
+  if(kind===0){ /* concentric arcs */
+    var cx = 60+r()*280, cy = H*(0.2+r()*0.6);
+    for(var i=1;i<=7;i++){
+      o += '<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+(i*16+r()*6).toFixed(1)+'" fill="none" stroke="var(--accent)" stroke-opacity="'+(0.45-i*0.045).toFixed(2)+'" stroke-width="1.1"/>';
+    }
+    o += '<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="7" fill="url(#'+gid+')"/>';
+  } else if(kind===1){ /* dot matrix */
+    for(var y=0;y<Math.ceil(H/22);y++){ for(var x=0;x<19;x++){
+      var v=r(); if(v<0.30) continue;
+      var rad = v>0.93?3.4:1.5;
+      o += '<circle cx="'+(14+x*22)+'" cy="'+(16+y*22)+'" r="'+rad+'" fill="var(--accent)" fill-opacity="'+(v>0.93?0.85:0.30)+'"/>';
+    }}
+  } else if(kind===2){ /* waves */
+    for(var w=0;w<6;w++){
+      var amp = 8+r()*22, off = H*0.18+w*(H*0.12), ph = r()*6;
+      var d='M0 '+off.toFixed(1);
+      for(var x2=0;x2<=W;x2+=20){ d += ' L'+x2+' '+(off+Math.sin(x2/58+ph)*amp).toFixed(1); }
+      o += '<path d="'+d+'" fill="none" stroke="var(--accent)" stroke-opacity="'+(0.5-w*0.06).toFixed(2)+'" stroke-width="1.2"/>';
+    }
+  } else if(kind===3){ /* network */
+    var pts=[], N=9;
+    for(var n=0;n<N;n++) pts.push([30+r()*(W-60), 20+r()*(H-40)]);
+    for(var a=0;a<N;a++) for(var b=a+1;b<N;b++){
+      var dx=pts[a][0]-pts[b][0], dy=pts[a][1]-pts[b][1];
+      if(Math.sqrt(dx*dx+dy*dy)<130)
+        o += '<line x1="'+pts[a][0].toFixed(1)+'" y1="'+pts[a][1].toFixed(1)+'" x2="'+pts[b][0].toFixed(1)+'" y2="'+pts[b][1].toFixed(1)+'" stroke="var(--accent)" stroke-opacity="0.26" stroke-width="1"/>';
+    }
+    pts.forEach(function(p,i){ o += '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="'+(i%3===0?4.4:2.4)+'" fill="'+(i%3===0?'url(#'+gid+')':'var(--accent)')+'" fill-opacity="'+(i%3===0?1:0.55)+'"/>'; });
+  } else { /* bars */
+    for(var bx=0;bx<24;bx++){
+      var hh = (0.12+r()*0.8)*H;
+      o += '<rect x="'+(8+bx*16.5)+'" y="'+(H-hh).toFixed(1)+'" width="7" height="'+hh.toFixed(1)+'" rx="3.5" fill="var(--accent)" fill-opacity="'+(0.16+r()*0.5).toFixed(2)+'"/>';
+    }
+  }
+  o += '</svg>';
+  return o;
+}
+
+/* =========================================================
+   PROJECTS
+   ========================================================= */
+var grid = document.getElementById('grid');
+var filtersEl = document.getElementById('filters');
+var curFilter = 'all', limit = 12;
+
+function catCount(c){ return PROJECTS.filter(function(p){ return p.cats.indexOf(c)>-1; }).length; }
+
+function renderFilters(){
+  var html = '<button class="fp'+(curFilter==='all'?' active':'')+'" data-f="all">'+T('all')+' <em>'+PROJECTS.length+'</em></button>';
+  var order = ['genai','nlp','cv','rag','speech','ml','dl','multi','rl'];
+  order.forEach(function(c){
+    html += '<button class="fp'+(curFilter===c?' active':'')+'" data-f="'+c+'">'+CATS[c][lang]+' <em>'+catCount(c)+'</em></button>';
+  });
+  html += '<span class="fdiv"></span>';
+  html += '<button class="fp'+(curFilter==='web'?' active':'')+'" data-f="web">'+CATS.web[lang]+' <em>'+catCount('web')+'</em></button>';
+  filtersEl.innerHTML = html;
+}
+
+function cardHTML(p, idx, i){
+  var wide = (i%5 < 2) ? ' wide' : '';
+  var desc = lang==='ar' ? p.desc_ar : p.desc;
+  var tags = p.tech.slice(0,3).map(function(t){ return '<span class="tag">'+t+'</span>'; }).join('');
+  return '<article class="card'+wide+'" data-idx="'+idx+'" style="animation-delay:'+Math.min(i*28,380)+'ms">'+
+    '<div class="card-art">'+artSVG(p.name,false)+'</div>'+
+    '<span class="card-idx">'+String(i+1).padStart(2,'0')+'</span>'+
+    '<div class="card-body">'+
+      '<h3>'+p.name+'</h3>'+
+      '<p>'+desc+'</p>'+
+      '<div class="tag-row">'+tags+'</div>'+
+      '<span class="card-open">'+T('github')+'</span>'+
+    '</div></article>';
+}
+
+function renderGrid(){
+  var list = PROJECTS.filter(function(p){ return curFilter==='all' || p.cats.indexOf(curFilter)>-1; });
+  var shown = list.slice(0, limit);
+  var html = shown.map(function(p,i){ return cardHTML(p, PROJECTS.indexOf(p), i); }).join('');
+
+  var pct = Math.round(shown.length/list.length*100);
+  if(list.length > limit){
+    html += '<div class="more-tile" id="moreTile">'+
+      '<div class="mt-l"><b>'+T('more')+'</b>'+
+      '<small>'+T('moreSub').replace('{a}',shown.length).replace('{b}',list.length)+'</small></div>'+
+      '<span class="mt-bar"><i style="width:'+pct+'%"></i></span>'+
+      '<span class="mt-go">'+T('moreGo')+' <span class="arr">↓</span></span></div>';
+  } else if(list.length > 12){
+    html += '<div class="more-tile" style="cursor:default;border-style:solid;opacity:.75">'+
+      '<div class="mt-l"><b>'+T('allDone').replace('{b}',list.length)+'</b>'+
+      '<small>'+T('moreSub').replace('{a}',shown.length).replace('{b}',list.length)+'</small></div>'+
+      '<span class="mt-bar"><i style="width:100%"></i></span></div>';
+  }
+  grid.innerHTML = html;
+}
+
+filtersEl.addEventListener('click', function(e){
+  var b = e.target.closest('.fp'); if(!b) return;
+  curFilter = b.dataset.f; limit = 12; renderFilters(); renderGrid();
+});
+grid.addEventListener('click', function(e){
+  var mt = e.target.closest('#moreTile');
+  if(mt){ limit += 12; renderGrid(); return; }
+  var c = e.target.closest('.card');
+  if(c) openModal(PROJECTS[+c.dataset.idx]);
+});
+
+/* =========================================================
+   SKILLS
+   ========================================================= */
+function renderSkills(){
+  document.getElementById('skillsGrid').innerHTML = SKILLS.map(function(s){
+    var n = catCount(s.c) + (s.c==='ml' ? catCount('dl') - PROJECTS.filter(function(p){return p.cats.indexOf('ml')>-1&&p.cats.indexOf('dl')>-1;}).length : 0);
+    return '<div class="sk" data-c="'+s.c+'">'+
+      '<div class="sk-top"><h4><span class="sk-dot"></span>'+s.t[lang]+'</h4>'+
+      '<span class="sk-count">'+n+' '+T('projects')+'</span></div>'+
+      '<div class="tag-row">'+s.k.map(function(k){return '<span class="tag">'+k+'</span>';}).join('')+'</div>'+
+      '<div class="sk-hint">'+T('skHint')+'</div></div>';
+  }).join('');
+}
+document.getElementById('skillsGrid').addEventListener('click', function(e){
+  var s = e.target.closest('.sk'); if(!s) return;
+  curFilter = s.dataset.c; limit = 12; renderFilters(); renderGrid();
+  document.getElementById('work').scrollIntoView({behavior:'smooth'});
+});
+
+/* =========================================================
+   CERTIFICATIONS
+   ========================================================= */
+var certFilter = 'all';
+function renderCerts(){
+  var groups = [{k:'all',l:{en:'All',ar:'الكل'}},{k:'ibm',l:{en:'IBM',ar:'IBM'}},
+                {k:'nvidia',l:{en:'NVIDIA',ar:'NVIDIA'}},{k:'other',l:{en:'Namasoft',ar:'Namasoft'}}];
+  document.getElementById('certTabs').innerHTML = groups.map(function(g){
+    var n = g.k==='all' ? CERTS.length : CERTS.filter(function(c){return c.g===g.k;}).length;
+    return '<button class="fp'+(certFilter===g.k?' active':'')+'" data-g="'+g.k+'">'+g.l[lang]+' <em>'+n+'</em></button>';
+  }).join('');
+  var list = CERTS.filter(function(c){ return certFilter==='all' || c.g===certFilter; });
+  document.getElementById('certGrid').innerHTML = list.map(function(c){
+    var inner = '<h4>'+c.n+'</h4><span class="meta"><span class="iss">'+c.i+'</span> · '+(lang==='ar'?c.da:c.d)+'</span>';
+    if(c.u){
+      return '<a class="cc" href="'+c.u+'" target="_blank" rel="noopener">'+inner+
+        '<span class="ext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>';
+    }
+    return '<div class="cc">'+inner+'</div>';
+  }).join('');
+}
+document.getElementById('certTabs').addEventListener('click', function(e){
+  var b = e.target.closest('.fp'); if(!b) return;
+  certFilter = b.dataset.g; renderCerts();
+});
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+var ov = document.getElementById('ov');
+function openModal(p){
+  document.getElementById('modalArt').innerHTML = artSVG(p.name,true);
+  document.getElementById('mTitle').textContent = p.name;
+  document.getElementById('mDesc').textContent = lang==='ar' ? p.desc_ar : p.desc;
+  document.getElementById('mTags').innerHTML = p.tech.map(function(t){return '<span class="tag">'+t+'</span>';}).join('');
+  document.getElementById('mCats').textContent = p.cats.map(function(c){ return CATS[c][lang]; }).join(' · ');
+  document.getElementById('mL1').textContent = T('builtWith');
+  document.getElementById('mL2').textContent = T('cats');
+  var l = document.getElementById('mLink'); l.href = p.url; l.textContent = T('github');
+  ov.classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeModal(){ ov.classList.remove('open'); document.body.style.overflow=''; }
+document.getElementById('modalClose').addEventListener('click', closeModal);
+ov.addEventListener('click', function(e){ if(e.target===ov) closeModal(); });
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeModal(); });
+
+/* =========================================================
+   THEME / ACCENT
+   ========================================================= */
+(function(){
+  var root = document.documentElement;
+  try{ var t=localStorage.getItem('fa-theme'); if(t) root.setAttribute('data-theme',t);
+       var a=localStorage.getItem('fa-accent'); if(a) root.setAttribute('data-accent',a); }catch(e){}
+  if(!root.getAttribute('data-theme')) root.setAttribute('data-theme','dark');
+  function icon(){
+    var light = root.getAttribute('data-theme')==='light';
+    document.getElementById('themeIcon').innerHTML = light
+      ? '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2M12 19.6v2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M2.4 12h2M19.6 12h2M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5" stroke-linecap="round"/>'
+      : '<path d="M21 12.6A9 9 0 1 1 11.4 3a7 7 0 0 0 9.6 9.6Z"/>';
+  }
+  icon();
+  document.getElementById('themeToggle').addEventListener('click', function(){
+    var next = root.getAttribute('data-theme')==='light' ? 'dark':'light';
+    root.setAttribute('data-theme', next);
+    try{ localStorage.setItem('fa-theme', next); }catch(e){}
+    icon(); paintHero();
+  });
+  document.getElementById('accentToggle').addEventListener('click', function(){
+    var next = root.getAttribute('data-accent')==='violet' ? 'rose':'violet';
+    root.setAttribute('data-accent', next);
+    try{ localStorage.setItem('fa-accent', next); }catch(e){}
+    paintHero();
+    toast(next==='rose' ? (lang==='ar'?'الوردي ✦':'Rose ✦') : (lang==='ar'?'البنفسجي ✦':'Violet ✦'));
+  });
+})();
+
+/* =========================================================
+   TOAST + COPY EMAIL
+   ========================================================= */
+var toastEl = document.getElementById('toast'), toastT;
+function toast(msg){
+  toastEl.textContent = msg; toastEl.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+}
+document.getElementById('copyMail').addEventListener('click', function(){
+  var mail = document.getElementById('mailText').textContent.trim();
+  function done(){ toast(T('copied')); }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(mail).then(done).catch(fallback);
+  } else { fallback(); }
+  function fallback(){
+    var ta=document.createElement('textarea'); ta.value=mail; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); done(); }catch(e){ toast(mail); }
+    document.body.removeChild(ta);
+  }
+});
+
+/* =========================================================
+   HERO CANVAS — interactive constellation
+   ========================================================= */
+var hc = document.getElementById('heroCanvas'), hx = hc.getContext('2d');
+var pts = [], mouse = {x:-999,y:-999}, heroOn = true, accentRGB = [226,79,118];
+function readAccent(){
+  var v = getComputedStyle(document.documentElement).getPropertyValue('--accent-rgb').trim();
+  var p = v.split(',').map(function(n){return parseInt(n,10);});
+  if(p.length===3 && !isNaN(p[0])) accentRGB = p;
+}
+function sizeHero(){
+  var d = Math.min(window.devicePixelRatio||1, 2);
+  hc.width = hc.offsetWidth*d; hc.height = hc.offsetHeight*d;
+  hx.setTransform(d,0,0,d,0,0);
+  var n = Math.min(44, Math.round(hc.offsetWidth*hc.offsetHeight/26000));
+  pts = [];
+  for(var i=0;i<n;i++){
+    pts.push({x:Math.random()*hc.offsetWidth, y:Math.random()*hc.offsetHeight,
+              vx:(Math.random()-.5)*.25, vy:(Math.random()-.5)*.25, r:Math.random()*1.7+.6});
+  }
+}
+function paintHero(){ readAccent(); }
+function drawHero(){
+  if(!heroOn){ requestAnimationFrame(drawHero); return; }
+  var W = hc.offsetWidth, H = hc.offsetHeight;
+  hx.clearRect(0,0,W,H);
+  var A = accentRGB.join(',');
+  for(var i=0;i<pts.length;i++){
+    var p = pts[i];
+    p.x += p.vx; p.y += p.vy;
+    if(p.x<0||p.x>W) p.vx*=-1;
+    if(p.y<0||p.y>H) p.vy*=-1;
+    var dx = p.x-mouse.x, dy = p.y-mouse.y, dm = Math.sqrt(dx*dx+dy*dy);
+    if(dm<110){ p.x += dx/dm*0.6; p.y += dy/dm*0.6; }
+    for(var j=i+1;j<pts.length;j++){
+      var q = pts[j], ddx=p.x-q.x, ddy=p.y-q.y, d2=Math.sqrt(ddx*ddx+ddy*ddy);
+      if(d2<118){
+        hx.strokeStyle = 'rgba('+A+','+(0.11*(1-d2/118)).toFixed(3)+')';
+        hx.lineWidth = 1; hx.beginPath(); hx.moveTo(p.x,p.y); hx.lineTo(q.x,q.y); hx.stroke();
+      }
+    }
+    var near = dm<130;
+    hx.fillStyle = 'rgba('+A+','+(near?0.6:0.3)+')';
+    hx.beginPath(); hx.arc(p.x,p.y,p.r*(near?1.7:1),0,6.283); hx.fill();
+  }
+  requestAnimationFrame(drawHero);
+}
+window.addEventListener('mousemove', function(e){
+  var r = hc.getBoundingClientRect();
+  mouse.x = e.clientX-r.left; mouse.y = e.clientY-r.top;
+});
+(function(){
+  var spot = document.getElementById('spot'), sx=0, sy=0, queued=false;
+  window.addEventListener('mousemove', function(e){
+    sx = e.clientX; sy = e.clientY;
+    if(queued) return; queued = true;
+    requestAnimationFrame(function(){
+      spot.style.setProperty('--mx', sx+'px');
+      spot.style.setProperty('--my', sy+'px');
+      queued = false;
+    });
+  }, {passive:true});
+})();
+window.addEventListener('resize', function(){ sizeHero(); sizeFeat(); });
+if('IntersectionObserver' in window){
+  new IntersectionObserver(function(es){ heroOn = es[0].isIntersecting; }).observe(hc);
+}
+readAccent(); sizeHero(); drawHero();
+
+/* =========================================================
+   FEATURED CANVAS — slow orbiting field
+   ========================================================= */
+var fc = document.getElementById('featCanvas'), fx = fc.getContext('2d'), fpts=[], featOn=true, ft=0;
+function sizeFeat(){
+  var d = Math.min(window.devicePixelRatio||1,2);
+  fc.width = fc.offsetWidth*d; fc.height = fc.offsetHeight*d;
+  fx.setTransform(d,0,0,d,0,0);
+  fpts = [];
+  for(var i=0;i<46;i++){
+    fpts.push({a:Math.random()*6.283, r:30+Math.random()*(Math.min(fc.offsetWidth,fc.offsetHeight)*0.44),
+               s:(0.0007+Math.random()*0.0016)*(Math.random()>.5?1:-1), z:Math.random()*2+0.7});
+  }
+}
+function drawFeat(){
+  if(!featOn){ requestAnimationFrame(drawFeat); return; }
+  var W=fc.offsetWidth,H=fc.offsetHeight,cx=W*0.5,cy=H*0.5;
+  fx.clearRect(0,0,W,H); ft++;
+  fx.strokeStyle='rgba(255,255,255,0.07)';
+  for(var k=1;k<=3;k++){ fx.beginPath(); fx.arc(cx,cy,k*(Math.min(W,H)*0.15),0,6.283); fx.stroke(); }
+  for(var i=0;i<fpts.length;i++){
+    var p=fpts[i]; p.a += p.s;
+    var x=cx+Math.cos(p.a)*p.r, y=cy+Math.sin(p.a)*p.r*0.62;
+    fx.fillStyle='rgba(255,255,255,'+(0.12+0.28*Math.abs(Math.sin(p.a+ft*0.006))).toFixed(2)+')';
+    fx.beginPath(); fx.arc(x,y,p.z,0,6.283); fx.fill();
+  }
+  requestAnimationFrame(drawFeat);
+}
+if('IntersectionObserver' in window){
+  new IntersectionObserver(function(es){ featOn = es[0].isIntersecting; }).observe(fc);
+}
+sizeFeat(); drawFeat();
+
+/* =========================================================
+   ROTOR (scramble)
+   ========================================================= */
+(function(){
+  var el = document.getElementById('rotor');
+  var words = {
+    en:["Generative AI","NLP & LLMs","Computer Vision","RAG systems","Applied ML"],
+    ar:["ذكاء اصطناعي توليدي","معالجة اللغة والـ LLMs","رؤية حاسوبية","أنظمة RAG","تعلّم آلي تطبيقي"]
+  };
+  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ!<>-_\\/[]{}=+*^?#";
+  var i = 0, busy = false, token = 0;
+  function scrambleTo(next){
+    if(busy) return; busy = true;
+    var myToken = token;
+    var from = el.textContent, len = Math.max(from.length,next.length), frame = 0;
+    var queue = [];
+    for(var c=0;c<len;c++){
+      queue.push({f:from[c]||'', t:next[c]||'', s:Math.floor(Math.random()*12), e:Math.floor(Math.random()*12)+12});
+    }
+    (function tick(){
+      if(myToken !== token){ busy = false; return; }
+      var out='', done=0;
+      for(var c=0;c<queue.length;c++){
+        var q=queue[c];
+        if(frame>=q.e){ done++; out+=q.t; }
+        else if(frame>=q.s){ out += (Math.random()<0.28 ? chars[Math.floor(Math.random()*chars.length)] : (q.c||(q.c=chars[Math.floor(Math.random()*chars.length)]))); }
+        else out += q.f;
+      }
+      el.textContent = out; frame++;
+      if(done===queue.length){ busy=false; return; }
+      requestAnimationFrame(tick);
+    })();
+  }
+  function fadeTo(next){
+    el.style.transition = 'opacity .3s, transform .3s';
+    el.style.opacity = '0'; el.style.transform = 'translateY(6px)';
+    setTimeout(function(){
+      el.textContent = next; el.style.opacity = '1'; el.style.transform = 'none';
+    }, 300);
+  }
+  function cycle(){
+    var w = words[lang]; i = (i+1)%w.length;
+    fadeTo(w[i]);
+  }
+  setInterval(cycle, 3400);
+  window.__rotorReset = function(){
+    token++; busy = false; i = 0;
+    el.style.opacity='1'; el.style.transform='none';
+    el.textContent = words[lang][0];
+  };
+})();
+
+/* =========================================================
+   MARQUEE
+   ========================================================= */
+(function(){
+  var t = document.getElementById('marqueeTrack');
+  var one = MARQUEE.map(function(m){ return '<span>'+m+'</span>'; }).join('');
+  t.innerHTML = one + one;
+})();
+
+/* =========================================================
+   CURSOR + MAGNETIC
+   ========================================================= */
+(function(){
+  if(window.matchMedia('(hover:none)').matches) return;
+  document.querySelectorAll('.magnetic').forEach(function(el){
+    el.addEventListener('mousemove', function(e){
+      var r = el.getBoundingClientRect();
+      el.style.transform = 'translate('+((e.clientX-r.left-r.width/2)*0.09)+'px,'+((e.clientY-r.top-r.height/2)*0.16)+'px)';
+    });
+    el.addEventListener('mouseleave', function(){ el.style.transform=''; });
+  });
+})();
+
+/* =========================================================
+   REVEAL / PROGRESS / COUNT-UP / SCROLLSPY
+   ========================================================= */
+(function(){
+  var prog = document.getElementById('prog');
+  function onScroll(){
+    var h = document.documentElement;
+    var pct = h.scrollTop/(h.scrollHeight-h.clientHeight)*100;
+    prog.style.width = pct+'%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal,.beat').forEach(function(el){ io.observe(el); });
+
+    var cio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target, to = +el.dataset.to, t0 = null;
+        requestAnimationFrame(function step(ts){
+          if(!t0) t0 = ts;
+          var p = Math.min((ts-t0)/1200,1), eased = 1-Math.pow(1-p,3);
+          el.textContent = Math.round(to*eased);
+          if(p<1) requestAnimationFrame(step);
+        });
+        cio.unobserve(el);
+      });
+    },{threshold:.5});
+    document.querySelectorAll('.cnt').forEach(function(el){ cio.observe(el); });
+
+    var links = [].slice.call(document.querySelectorAll('#navLinks a'));
+    var sio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href')==='#'+e.target.id); });
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    ['story','work','skills','experience','certifications'].forEach(function(id){
+      var s = document.getElementById(id); if(s) sio.observe(s);
+    });
+  } else {
+    document.querySelectorAll('.reveal,.beat').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+
+/* =========================================================
+   MOBILE SHEET
+   ========================================================= */
+(function(){
+  var sh = document.getElementById('sheet');
+  document.getElementById('burgerBtn').addEventListener('click', function(){ sh.classList.add('open'); });
+  document.getElementById('closeSheet').addEventListener('click', function(){ sh.classList.remove('open'); });
+  sh.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ sh.classList.remove('open'); }); });
+})();
+
+/* =========================================================
+   NOOR — presence layer (no AI yet)
+   ========================================================= */
+(function(){
+  var noor = document.getElementById('noor');
+  if(!noor) return;
+  var bubble = document.getElementById('noorBubble');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var gone = false, dragging = false, sectionPose = 'idle', busy = false, woke = reduce;
+  var startedAt = Date.now();
+
+  var TXT = {
+    en:{ hi:"Oh — you're here. I'm Noor.",
+         tip:"Drag me anywhere you like.",
+         work:"53 projects. Take your time.",
+         skills:"Everything up there was built with this.",
+         story:"This part is worth reading.",
+         contact:"Say hi — she reads everything.",
+         back:"You called?",
+         poke:["I'm awake, promise.","Try the light switch up there.","Still here.","You can move me, you know."] },
+    ar:{ hi:"أهلاً — أنا نور.",
+         tip:"تقدر تسحبني في أي مكان.",
+         work:"٥٣ مشروع. خد وقتك.",
+         skills:"كل اللي فوق اتبنى بالأدوات دي.",
+         story:"الجزء ده يستاهل تقراه.",
+         contact:"سلّم عليها — بتقرأ كل حاجة.",
+         back:"نادتني؟",
+         poke:["صاحي، بجد.","جرّب زرار النهاري فوق.","لسه هنا.","تقدر تحركني براحتك."] }
+  };
+  function L(){ return document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en'; }
+
+  var bT;
+  function say(key, ms){
+    var t = TXT[L()][key];
+    if(Object.prototype.toString.call(t) === '[object Array]'){ t = t[Math.floor(Math.random()*t.length)]; }
+    if(!t) return;
+    bubble.textContent = t;
+    bubble.classList.add('show');
+    clearTimeout(bT);
+    bT = setTimeout(function(){ bubble.classList.remove('show'); }, ms || 4200);
+  }
+  function posePinned(p, ms){
+    busy = true; noor.dataset.pose = p;
+    setTimeout(function(){ busy = false; noor.dataset.pose = sectionPose; }, ms);
+  }
+
+  /* he starts big, floating over the orb, then settles into the corner */
+  var settled = false;
+  function introTarget(){
+    /* on a wide screen the orb sits exactly where we want him;
+       on a phone it is below the fold, so use the top of the first screen instead */
+    var orb = document.querySelector('.orb-stage');
+    if(orb){
+      var o = orb.getBoundingClientRect();
+      if(o.width > 60 && o.top > 40 && o.bottom < window.innerHeight - 24){
+        return {x:o.left + o.width/2, y:o.top + o.height*0.42};
+      }
+    }
+    var rtl = document.documentElement.getAttribute('dir') === 'rtl';
+    return {x: window.innerWidth * (rtl ? 0.30 : 0.70), y: window.innerHeight * 0.38};
+  }
+  function stageOnOrb(){
+    noor.classList.add('intro');
+    var t = introTarget();
+    var r = noor.getBoundingClientRect();
+    if(r.width < 20){ noor.classList.remove('intro'); return false; }
+    noor.style.setProperty('--nx', Math.round(t.x - (r.left + r.width/2))+'px');
+    noor.style.setProperty('--ny', Math.round(t.y - (r.top + r.height/2))+'px');
+    return true;
+  }
+  function settle(){
+    if(settled) return;
+    settled = true;
+    noor.classList.remove('intro');
+    noor.style.setProperty('--nx','0px');
+    noor.style.setProperty('--ny','0px');
+    setTimeout(function(){ noor.classList.add('settled'); }, 1000);
+  }
+
+  if(reduce){
+    noor.dataset.pose = 'idle';
+    noor.classList.add('settled');
+    woke = true;
+  } else {
+    var staged = stageOnOrb();
+    if(!staged){ noor.classList.add('settled'); }
+    setTimeout(function(){ noor.dataset.pose = 'waking'; }, 2200);
+    setTimeout(function(){ noor.dataset.pose = 'look'; }, 3300);
+    setTimeout(function(){ noor.dataset.pose = 'wave'; say('hi', 4600); }, 4300);
+    setTimeout(function(){ woke = true; noor.dataset.pose = sectionPose; settle(); }, 7200);
+    setTimeout(function(){ if(!gone) say('tip', 4000); }, 9800);
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 160) settle();
+    }, {passive:true});
+    window.addEventListener('resize', function(){
+      if(!settled && noor.classList.contains('intro')) stageOnOrb();
+    });
+  }
+
+  var qd = false, mx = 0, my = 0;
+  window.addEventListener('mousemove', function(e){
+    mx = e.clientX; my = e.clientY;
+    if(qd) return; qd = true;
+    requestAnimationFrame(function(){
+      qd = false;
+      if(gone || noor.dataset.pose === 'sleep') return;
+      var r = noor.getBoundingClientRect();
+      var dx = (mx - (r.left + r.width/2)) / Math.max(window.innerWidth/2, 1);
+      var dy = (my - (r.top + r.height*0.36)) / Math.max(window.innerHeight/2, 1);
+      noor.style.setProperty('--px', Math.max(-1,Math.min(1,dx))*9 + 'px');
+      noor.style.setProperty('--py', Math.max(-1,Math.min(1,dy))*6 + 'px');
+    });
+  }, {passive:true});
+
+  var sx=0, sy=0, ox=0, oy=0, moved=0;
+  noor.addEventListener('pointerdown', function(e){
+    if(gone) return;
+    dragging = true; moved = 0;
+    if(typeof settle === 'function') settle();
+    sx = e.clientX; sy = e.clientY;
+    ox = parseFloat(noor.style.getPropertyValue('--nx')) || 0;
+    oy = parseFloat(noor.style.getPropertyValue('--ny')) || 0;
+    noor.classList.add('dragging');
+    try{ noor.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  noor.addEventListener('pointermove', function(e){
+    if(!dragging) return;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    moved = Math.max(moved, Math.abs(dx) + Math.abs(dy));
+    noor.style.setProperty('--nx', (ox+dx) + 'px');
+    noor.style.setProperty('--ny', (oy+dy) + 'px');
+  });
+  noor.addEventListener('pointerup', function(){
+    if(!dragging) return;
+    dragging = false; noor.classList.remove('dragging');
+    if(moved < 5){
+      posePinned('surprise', 700);
+      setTimeout(function(){ say('poke'); }, 250);
+      return;
+    }
+    var r = noor.getBoundingClientRect();
+    var cx = r.left + r.width/2, cy = r.top + r.height/2;
+    if(cx < 0 || cx > window.innerWidth || cy < 0 || cy > window.innerHeight) dismiss();
+  });
+  noor.addEventListener('pointercancel', function(){
+    dragging = false; noor.classList.remove('dragging');
+  });
+
+  function dismiss(){
+    gone = true; noor.classList.add('gone'); bubble.classList.remove('show');
+  }
+  function recall(){
+    gone = false;
+    noor.style.setProperty('--nx','0px'); noor.style.setProperty('--ny','0px');
+    noor.classList.remove('gone');
+    posePinned('surprise', 800);
+    setTimeout(function(){ say('back', 3200); }, 400);
+  }
+  var nb = document.getElementById('noorBtn');
+  if(nb) nb.addEventListener('click', function(){ if(gone){ recall(); } else { dismiss(); } });
+
+  var lt = document.getElementById('langToggle');
+  if(lt) lt.addEventListener('click', function(){ bubble.classList.remove('show'); clearTimeout(bT); });
+
+  var MAP = {hero:'idle', story:'think', work:'point', skills:'think',
+             experience:'idle', certifications:'idle', milestones:'idle', contact:'wave'};
+  var spoken = {}, secT;
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var id = e.target.id;
+        clearTimeout(secT);
+        secT = setTimeout(function(){
+          sectionPose = MAP[id] || 'idle';
+          if(!busy && woke) noor.dataset.pose = sectionPose;
+          if(!spoken[id] && TXT.en[id] && !gone && (Date.now() - startedAt) > 11000){
+            spoken[id] = 1; say(id, 3800);
+          }
+        }, 900);
+      });
+    }, {rootMargin:'-48% 0px -47% 0px'});
+    Object.keys(MAP).forEach(function(id){
+      var el = document.getElementById(id); if(el) io.observe(el);
+    });
+  }
+
+  var lastMove = Date.now();
+  window.addEventListener('mousemove', function(){ lastMove = Date.now(); }, {passive:true});
+  window.addEventListener('scroll', function(){ lastMove = Date.now(); }, {passive:true});
+  if(!reduce){
+    setInterval(function(){
+      if(gone || busy || dragging) return;
+      if(Date.now() - lastMove < 18000) return;
+      var idles = ['look','yawn','think'];
+      posePinned(idles[Math.floor(Math.random()*idles.length)], 2600);
+      lastMove = Date.now();
+    }, 9000);
+  }
+})();
+
+/* =========================================================
+   LANGUAGE
+   ========================================================= */
+(function(){
+  var stored = null;
+  try{ stored = localStorage.getItem('fa-lang'); }catch(e){}
+  function apply(l){
+    lang = l;
+    var root = document.documentElement;
+    root.setAttribute('lang', l);
+    root.setAttribute('dir', l==='ar' ? 'rtl':'ltr');
+    document.getElementById('langToggle').textContent = l==='ar' ? 'AR':'EN';
+    document.querySelectorAll('[data-ar]').forEach(function(el){
+      if(el.dataset.enOriginal === undefined) el.dataset.enOriginal = el.innerHTML;
+      el.innerHTML = (l==='ar') ? el.dataset.ar : el.dataset.enOriginal;
+    });
+    renderFilters(); renderGrid(); renderSkills(); renderCerts();
+    if(window.__rotorReset) window.__rotorReset();
+  }
+  document.getElementById('langToggle').addEventListener('click', function(){
+    var next = lang==='ar' ? 'en':'ar';
+    try{ localStorage.setItem('fa-lang', next); }catch(e){}
+    apply(next);
+  });
+  apply(stored==='ar' ? 'ar':'en');
+})();
+</script>
+</body>
+</html>
